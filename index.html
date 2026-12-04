@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sk">
+<html lang="sk" data-skin="bmw">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,106 +7,135 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="CRAZY WORKS">
 <meta name="theme-color" content="#121417"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="data:image/png;base64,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"><link rel="icon" href="data:image/png;base64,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">
 <title>CRAZY WORKS – servisná knižka</title>
+<script>try{var k=localStorage.getItem('cw-skin');if(k)document.documentElement.dataset.skin=k}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sporty, precise, motorsport pit-wall logbook for a BMW owner.
-   IDEA: the instrument cluster and carbon trim of a performance car; tricolour racing stripes.
-   PICTURE: round tachometer-style dial whose needle shows the car's mileage, digital odometer inside.
-   COLOUR and TYPE: carbon black, steel grey, racing blue #1c69d4, stripes light blue/dark blue/red; Titillium Web + Inter.
-   LAYOUT: one column up to 820px, carbon hero with dial, stripe, sticky tabs, cards, add button bottom right. */
-:root{color-scheme:dark;--bg:#0b0c0e;--ink:#eef1f4;--mut:#8f98a3;--line:#24282e;--card:#14171b;--card2:#1a1e23;--field:#0f1215;
---blue:#1c69d4;--lb:#4fb4e6;--db:#24408f;--red:#e2231a;--warn:#f2a33a;--ok:#4cd290}
-:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: sporty, precise pit-wall logbook for a tuning garage.
+   IDEA: the instrument cluster and carbon trim of a performance car.
+   PICTURE: round dial (or digital odometer) showing the car's mileage, on a carbon band.
+   COLOUR and TYPE: three skins – BMW (racing blue + tricolour stripes), Dark (black/white like the logo), Light (white body, red accent); Titillium Web + Inter.
+   LAYOUT: one column up to 820px, carbon hero, sticky tabs, cards, add button bottom right; settings as its own page. */
+:root{color-scheme:dark;
+--bg:#0b0c0e;--ink:#eef1f4;--mut:#8f98a3;--line:#24282e;--card:#14171b;--card2:#1a1e23;--field:#0f1215;--fline:#2c3138;
+--acc:#1c69d4;--on-acc:#fff;--acc-soft:#1c69d42e;--acc-ink:#8cc0ff;--b1:#24408f;--b2:#1c69d4;--b3:#4fb4e6;
+--red:#e2231a;--late-bg:#3a1210;--late-ink:#ff7a70;--late-line:#7a231c;--soon-bg:#33260c;--soon-ink:#f2a33a;--soon-line:#6a4b12;--ok-bg:#11301f;--ok-ink:#4cd290;
+--hero:radial-gradient(120% 90% at 85% 10%,#1c69d433,#0000 60%),linear-gradient(45deg,#0000 25%,#ffffff07 25% 50%,#0000 50% 75%,#ffffff07 75%) 0 0/8px 8px,linear-gradient(-45deg,#0000 25%,#00000040 25% 50%,#0000 50% 75%,#00000040 75%) 0 0/8px 8px,#121417;
+--hmut:#a3acb6;--ctl:#1b1f24;--cline:#333941;--kpi:#16191d;--kgap:#2c3138;--tabs:#0b0c0ef2;--sheet:#101215;--hover:#3a4250}
+:root[data-skin=dark]{--bg:#080808;--ink:#f2f2f2;--mut:#9b9b9b;--line:#262626;--card:#131313;--card2:#191919;--field:#0d0d0d;--fline:#2f2f2f;
+--acc:#f2f2f2;--on-acc:#0a0a0a;--acc-soft:#ffffff17;--acc-ink:#e9e9e9;--b1:#3a3a3a;--b2:#9a9a9a;--b3:#f2f2f2;
+--hero:linear-gradient(45deg,#0000 25%,#ffffff06 25% 50%,#0000 50% 75%,#ffffff06 75%) 0 0/8px 8px,linear-gradient(-45deg,#0000 25%,#00000050 25% 50%,#0000 50% 75%,#00000050 75%) 0 0/8px 8px,#111;
+--hmut:#a6a6a6;--ctl:#1c1c1c;--cline:#353535;--kpi:#161616;--kgap:#2b2b2b;--tabs:#080808f2;--sheet:#111;--hover:#4a4a4a}
+:root[data-skin=light]{color-scheme:light;--bg:#f2f3f5;--ink:#15181c;--mut:#5c636c;--line:#dde1e6;--card:#fff;--card2:#fff;--field:#fff;--fline:#cdd3d9;
+--acc:#d4231b;--on-acc:#fff;--acc-soft:#d4231b14;--acc-ink:#b51d16;--b1:#f0a29e;--b2:#e0463e;--b3:#c81e16;
+--red:#d4231b;--late-bg:#fde4e2;--late-ink:#c01c15;--late-line:#f3b3ae;--soon-bg:#fdf0d9;--soon-ink:#9a5a00;--soon-line:#f0cf95;--ok-bg:#e2f4ea;--ok-ink:#17794d;
+--hero:linear-gradient(45deg,#0000 25%,#ffffff06 25% 50%,#0000 50% 75%,#ffffff06 75%) 0 0/8px 8px,#1b1e22;
+--tabs:#f2f3f5f2;--sheet:#fff;--hover:#b9c0c8}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 body.lock{overflow:hidden}
 h1,h2,h3{font-family:"Titillium Web",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
 button,input,select,textarea{font:inherit;color:inherit}
 .wrap{max-width:820px;margin:0 auto}
-.hero{position:relative;color:#f2f4f6;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 26px max(16px,env(safe-area-inset-left));
-background:radial-gradient(120% 90% at 85% 10%,#1c69d433,#0000 60%),linear-gradient(45deg,#0000 25%,#ffffff07 25% 50%,#0000 50% 75%,#ffffff07 75%) 0 0/8px 8px,linear-gradient(-45deg,#0000 25%,#00000040 25% 50%,#0000 50% 75%,#00000040 75%) 0 0/8px 8px,#121417}
-.stripe{height:7px;background:linear-gradient(90deg,var(--lb) 0 33.4%,var(--db) 0 66.7%,var(--red) 0)}
+.hero{color:#f2f4f6;background:var(--hero);padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 26px max(16px,env(safe-area-inset-left))}
+.stripe{height:7px;background:linear-gradient(90deg,#4fb4e6 0 33.4%,#24408f 0 66.7%,#e2231a 0)}
+:root:not([data-skin=bmw]) .stripe{display:none}
 .bar{display:flex;gap:8px;align-items:center}
-.bar .brand{font:italic 700 24px "Titillium Web",sans-serif;margin-inline-end:auto;display:flex;align-items:center;gap:10px}
-.bar .brand::before{content:"";width:30px;height:12px;transform:skewX(-20deg);background:linear-gradient(90deg,var(--lb) 0 33.4%,var(--db) 0 66.7%,var(--red) 0)}
-.sel{appearance:none;background:#1b1f24 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid #333941;border-radius:8px;padding:0 34px 0 12px;height:44px;max-width:52vw;color:#fff;font-size:16px}
-.ib{height:44px;min-width:44px;border-radius:8px;border:1px solid #333941;background:#1b1f24;color:#fff;font-size:22px;cursor:pointer}
+.brand{font:italic 700 24px "Titillium Web",sans-serif;margin-inline-end:auto;display:flex;align-items:center;gap:10px;white-space:nowrap;letter-spacing:.02em}
+:root[data-skin=bmw] .brand::before{content:"";width:30px;height:12px;flex:none;transform:skewX(-20deg);background:linear-gradient(90deg,#4fb4e6 0 33.4%,#24408f 0 66.7%,#e2231a 0)}
+.sel{appearance:none;background:var(--ctl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid var(--cline);border-radius:8px;padding:0 34px 0 12px;height:44px;max-width:42vw;color:#fff;font-size:16px}
+.ib{height:44px;min-width:44px;border-radius:8px;border:1px solid var(--cline);background:var(--ctl);color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center;padding:0}
+.ib svg{width:22px;height:22px}
 .car{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:18px 24px;align-items:center;margin-top:20px}
 .plate{display:inline-flex;align-items:stretch;background:#fff;color:#111;border:2px solid #111;border-radius:6px;box-shadow:0 0 0 2px #fff,0 6px 18px #000a;overflow:hidden;font:700 26px/1 "Titillium Web",sans-serif;letter-spacing:.06em}
 .plate .eu{background:#1747a6;color:#fff;font-size:12px;padding:16px 6px 4px;display:flex;align-items:flex-end;position:relative}
 .plate .eu::before{content:"";position:absolute;top:5px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:2px dotted #ffd400}
 .plate b{padding:6px 14px 4px}
 .car h1{font-size:clamp(34px,7vw,50px);font-style:italic;margin-top:14px;letter-spacing:-.01em}
-.car .sub{color:#a3acb6;margin:6px 0 0;font-size:15px}
+.car .sub{color:var(--hmut);margin:6px 0 0;font-size:15px}
+.hero .btn{background:var(--ctl);border-color:var(--cline);color:#fff}
+.arch{display:inline-block;margin-left:8px;font:600 13px Inter,sans-serif;padding:2px 8px;border-radius:4px;background:#ffffff1f;vertical-align:middle;font-style:normal}
 .dial{width:240px;height:240px;justify-self:end;filter:drop-shadow(0 10px 30px #000c)}
 .dial svg{width:100%;height:100%;display:block;font-family:"Titillium Web",Inter,sans-serif}
 .dial .nd{transition:transform 1.2s cubic-bezier(.2,.9,.25,1.1)}
+.odo{justify-self:end;text-align:right}
+.odo .d{display:flex;gap:4px;justify-content:flex-end}
+.odo .d span{width:34px;height:52px;display:grid;place-items:center;font:700 38px "Titillium Web",sans-serif;color:#fff;background:linear-gradient(#0a0b0c,#2b2e32 48%,#0a0b0c);border-radius:5px;box-shadow:inset 0 1px 0 #ffffff26,0 2px 0 #000}
+.odo .d span.z{color:#5f666e}
+.odo small{display:block;color:var(--hmut);font-size:13px;margin-top:6px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#2c3138;border-radius:10px;overflow:hidden;margin-top:22px}
 .kpis div{background:#16191d;padding:12px 14px 12px 18px;position:relative}
-.kpis div::before{content:"";position:absolute;left:6px;top:12px;bottom:12px;width:3px;background:var(--blue);transform:skewX(-12deg)}
+:root[data-skin=dark] .kpis{background:#2b2b2b}:root[data-skin=dark] .kpis div{background:#161616}
+.kpis div::before{content:"";position:absolute;left:6px;top:12px;bottom:12px;width:3px;background:var(--acc);transform:skewX(-12deg)}
+:root[data-skin=light] .kpis div::before{background:#e2231a}
 .kpis b{display:block;font:italic 700 25px/1.1 "Titillium Web",sans-serif;white-space:nowrap}
-.kpis span{font-size:13px;color:#a3acb6}
+.kpis span{font-size:13px;color:var(--hmut)}
 .alert{display:flex;gap:10px;align-items:center;margin-top:14px;padding:10px 14px;border-radius:8px;background:#3a1210;color:#ffd9d5;font-size:15px;border:1px solid #7a231c;cursor:pointer;width:100%;text-align:left}
 .alert.soon{background:#33260c;color:#ffe6bd;border-color:#6a4b12}
 .welcome{padding:30px 0 10px}.welcome h1{font-size:clamp(36px,8vw,54px);font-style:italic}.welcome p{color:#b9c0c7;max-width:34em}
-.tabs{position:sticky;top:0;z-index:5;background:#0b0c0ef2;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(8px,env(safe-area-inset-left))}
+.tabs{position:sticky;top:0;z-index:5;background:var(--tabs);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(8px,env(safe-area-inset-left))}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;border:0;background:none;padding:0 14px;height:52px;font:600 16px "Titillium Web",Inter,sans-serif;color:var(--mut);position:relative;cursor:pointer}
-.tabs button[aria-selected=true]{color:#fff}
-.tabs button[aria-selected=true]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:4px;background:linear-gradient(90deg,var(--lb) 0 33.4%,var(--db) 0 66.7%,var(--red) 0)}
+.tabs button[aria-selected=true]{color:var(--ink)}
+.tabs button[aria-selected=true]::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:4px;background:var(--acc)}
+:root[data-skin=bmw] .tabs button[aria-selected=true]::after{background:linear-gradient(90deg,#4fb4e6 0 33.4%,#24408f 0 66.7%,#e2231a 0)}
 main{padding:18px max(16px,env(safe-area-inset-right)) calc(110px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
-main h2{font-size:27px;font-style:italic;margin:28px 0 12px}main h2:first-child{margin-top:4px}
+main h2{font-size:27px;font-style:italic;margin:28px 0 12px}main h2:first-child,.bkw+h2{margin-top:4px}
+.bkw{margin:0 0 14px}.bkw button{border:0;background:none;padding:4px 0;color:var(--late-ink);font-size:13px;font-weight:500;cursor:pointer;text-align:left;text-decoration:underline;text-underline-offset:3px}
 .list{display:grid;gap:10px}
 .item{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;text-align:left;width:100%;transition:border-color .15s}
-.item:hover{border-color:#3a4250}
-.item:focus-visible,.btn:focus-visible,.tabs button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lb);outline-offset:2px}
+.item:hover{border-color:var(--hover)}
+:focus-visible{outline:3px solid var(--b3);outline-offset:2px}
 .date{grid-row:span 2;text-align:center;border-right:1px solid var(--line);padding-right:12px}
 .date b{display:block;font:italic 700 28px/1 "Titillium Web",sans-serif}.date span{font-size:13px;color:var(--mut);white-space:nowrap}
 .item h3{font:600 16px/1.3 Inter,sans-serif}
 .item .meta{font-size:14px;color:var(--mut);grid-column:2}
 .item .amt{grid-row:span 2;font-weight:600;white-space:nowrap;text-align:right}
 .item .amt small{display:block;font-weight:400;color:var(--mut);font-size:13px}
-.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:4px;background:#1c69d42e;color:#8cc0ff;margin-right:6px}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:4px;background:var(--acc-soft);color:var(--acc-ink);margin-right:6px}
 .st{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:4px;white-space:nowrap}
-.st.late{background:#3a1210;color:#ff7a70}.st.soon{background:#33260c;color:var(--warn)}.st.ok{background:#11301f;color:var(--ok)}.st.done{background:var(--line);color:var(--mut)}
+.st.late{background:var(--late-bg);color:var(--late-ink)}.st.soon{background:var(--soon-bg);color:var(--soon-ink)}.st.ok{background:var(--ok-bg);color:var(--ok-ink)}.st.done{background:var(--line);color:var(--mut)}
 .rows{display:grid;gap:9px}
 .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
-.row .tr{height:12px;background:var(--card2);overflow:hidden;transform:skewX(-20deg)}.row .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--db),var(--blue) 70%,var(--lb))}
+.row .tr{height:12px;background:var(--line);overflow:hidden;transform:skewX(-20deg)}.row .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--b1),var(--b2) 70%,var(--b3))}
+.row .tr i.y{background:linear-gradient(90deg,var(--line),var(--b3))}
 .row b{white-space:nowrap;font-weight:600}
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tools input{flex:1 1 220px}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
 .chips button{flex:none;height:36px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
-.chips button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.chips button[aria-pressed=true]{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
 .yr{font:italic 700 20px "Titillium Web",sans-serif;color:var(--mut);margin:18px 0 8px;display:flex;justify-content:space-between}
-.empty{border:1px dashed #333941;border-radius:10px;padding:26px 18px;text-align:center;color:var(--mut)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:8px;border:1px solid #333941;background:var(--card2);font-weight:600;cursor:pointer;text-decoration:none;color:var(--ink)}
-.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
-.btn.danger{color:#ff7a70}.btn.danger.arm{background:var(--red);color:#fff;border-color:var(--red)}
+.empty{border:1px dashed var(--fline);border-radius:10px;padding:26px 18px;text-align:center;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--fline);background:var(--card2);font-weight:600;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.btn.danger{color:var(--late-ink)}.btn.danger.arm{background:var(--red);color:#fff;border-color:var(--red)}
 .btn.sm{height:36px;padding:0 12px;font-size:14px}
-.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:8;height:56px;padding:0 24px;border-radius:8px;border:0;background:var(--blue);color:#fff;font:italic 700 18px "Titillium Web",sans-serif;box-shadow:0 8px 24px #1c69d466;cursor:pointer;overflow:hidden}
-.fab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--lb) 0 33.4%,var(--db) 0 66.7%,var(--red) 0)}
+.btn:disabled{opacity:.35;cursor:default}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:8;height:56px;padding:0 24px;border-radius:8px;border:0;background:var(--acc);color:var(--on-acc);font:italic 700 18px "Titillium Web",sans-serif;box-shadow:0 8px 24px #0007;cursor:pointer;overflow:hidden}
+:root[data-skin=bmw] .fab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#4fb4e6 0 33.4%,#24408f 0 66.7%,#e2231a 0)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
 .card p{margin:0 0 12px}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .mini b{display:block;font:italic 700 28px/1.1 "Titillium Web",sans-serif;white-space:nowrap}.mini span{font-size:13px;color:var(--mut)}
 #sheet{position:fixed;inset:0;z-index:20;background:#000b;display:flex;align-items:flex-end;justify-content:center}
 #sheet[hidden]{display:none}
-#sheet .in{background:#101215;border-top:4px solid var(--blue);width:100%;max-width:640px;max-height:92vh;overflow-y:auto;border-radius:14px 14px 0 0;padding:0 18px calc(20px + env(safe-area-inset-bottom));animation:up .22s ease-out}
+#sheet .in{background:var(--sheet);border-top:4px solid var(--acc);width:100%;max-width:640px;max-height:92vh;overflow-y:auto;border-radius:14px 14px 0 0;padding:0 18px calc(20px + env(safe-area-inset-bottom));animation:up .22s ease-out}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
-@media(prefers-reduced-motion:reduce){#sheet .in{animation:none}.dial .nd{transition:none}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@media(prefers-reduced-motion:reduce){#sheet .in{animation:none}.dial .nd{transition:none}.pdots.bad{animation:none}}
 @media(min-width:700px){#sheet{align-items:center}#sheet .in{border-radius:14px}}
-.sh{position:sticky;top:0;background:#101215;display:flex;align-items:center;gap:10px;padding:16px 0 12px;z-index:1}
+.sh{position:sticky;top:0;background:var(--sheet);display:flex;align-items:center;gap:10px;padding:16px 0 12px;z-index:1}
 .sh h2{font-size:28px;font-style:italic;margin-right:auto}
-.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--card2);font-size:24px;cursor:pointer}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--line);font-size:24px;cursor:pointer;flex:none}
 .fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .f{display:grid;gap:5px;grid-column:span 2}.f.h{grid-column:span 1}
 .f label{font-size:14px;font-weight:500;color:var(--mut)}
-.f input,.f select,.f textarea{width:100%;min-height:46px;border:1px solid #2c3138;border-radius:8px;background:var(--field);padding:10px 12px;font-size:16px}
+.f input,.f select,.f textarea,.in2{width:100%;min-height:46px;border:1px solid var(--fline);border-radius:8px;background:var(--field);padding:10px 12px;font-size:16px}
 .f textarea{min-height:84px;resize:vertical}
 .f.bad input,.f.bad select{border-color:var(--red)}
-.f.ck{display:flex;align-items:center;gap:10px}.f.ck input{width:24px;min-height:24px;height:24px;accent-color:var(--blue)}.f.ck label{color:var(--ink);font-size:16px}
+.f.ck{display:flex;align-items:center;gap:10px}.f.ck input{width:24px;min-height:24px;height:24px;accent-color:var(--acc)}.f.ck label{color:var(--ink);font-size:16px}
+.qp{display:flex;gap:6px;flex-wrap:wrap}.qp button{height:34px;padding:0 12px;border-radius:6px;border:1px solid var(--fline);background:var(--card2);font-size:14px;font-weight:600;cursor:pointer}
 .hint{font-size:13px;color:var(--mut);grid-column:span 2;margin:-4px 0 0}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin:14px 0 10px}
 .thumbs .t{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--card);border:0;padding:0;cursor:pointer}
@@ -115,15 +144,58 @@ main h2{font-size:27px;font-style:italic;margin:28px 0 12px}main h2:first-child{
 .acts{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}.acts .sp{margin-right:auto}
 dl.dt{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 12px;margin:0}dl.dt dt{color:var(--mut);font-size:14px}dl.dt dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 #lb{position:fixed;inset:0;z-index:30;background:#000e;display:grid;place-items:center;padding:20px}#lb[hidden]{display:none}#lb img{max-width:100%;max-height:90vh;border-radius:8px}
-#toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;background:#fff;color:#111;padding:10px 16px;border-radius:8px;font-size:15px;max-width:90vw}#toast[hidden]{display:none}
+#toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:15px;max-width:90vw}#toast[hidden]{display:none}
 .foot{font-size:13px;color:var(--mut);margin-top:28px}
-@media(max-width:600px){.car{grid-template-columns:minmax(0,1fr)}.dial{justify-self:center;width:230px;height:230px;margin-top:4px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:6.5em minmax(0,1fr) auto}}
+/* settings */
+.sback{display:flex;align-items:center;gap:12px;margin-bottom:6px}.sback h2{margin:0!important}
+.sec{margin-top:26px}.sec>h3{font-size:22px;font-style:italic;margin-bottom:10px}
+.skins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.skin{border:2px solid var(--line);border-radius:10px;padding:0;background:var(--card);cursor:pointer;overflow:hidden;text-align:left}
+.skin[aria-pressed=true]{border-color:var(--acc)}
+.skin i{display:block;height:64px;position:relative}
+.skin i::after{content:"";position:absolute;left:10px;bottom:10px;width:46%;height:12px;border-radius:3px;background:var(--sw)}
+.skin span{display:block;padding:8px 10px;font-weight:600;font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--fline);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card2);height:40px;padding:0 14px;cursor:pointer;font-weight:600;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--on-acc)}
+.srow{display:flex;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.srow:first-child{border-top:0;padding-top:0}
+.srow .nm{flex:1 1 140px;font-weight:500}
+.srow .nm small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+.srow .in2{min-height:40px;padding:6px 10px;flex:1 1 140px;width:auto}
+.srow .in2.n{flex:0 0 92px}
+.ico{width:40px;height:40px;border-radius:8px;border:1px solid var(--fline);background:var(--card2);cursor:pointer;font-size:17px;flex:none;display:grid;place-items:center}
+.ico[aria-pressed=true]{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+.ico:disabled{opacity:.3;cursor:default}
+.lbl{font-size:13px;color:var(--mut);min-width:3.2em}
+.srow.rt{display:grid;grid-template-columns:minmax(0,1fr) 72px auto 92px auto 40px;gap:8px}.srow.rt .in2{width:100%;flex:none}
+@media(max-width:600px){.srow .nm{flex-basis:100%}.srow.rt{grid-template-columns:72px auto minmax(0,1fr) auto 40px}.srow.rt .in2:first-child{grid-column:1/-1}}
+.sw{position:relative;width:52px;height:32px;flex:none}.sw input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sw i{position:absolute;inset:0;border-radius:99px;background:var(--fline);transition:background .15s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .15s}
+.sw input:checked+i{background:var(--acc)}.sw input:checked+i::after{transform:translateX(20px)}
+:root[data-skin=dark] .sw input:checked+i::after{background:#111}
+.sw input:focus-visible+i{outline:3px solid var(--b3);outline-offset:2px}
+/* pin lock */
+#lock{position:fixed;inset:0;z-index:50;background:var(--hero);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:max(24px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom))}
+#lock[hidden]{display:none}
+#lock h2{font:italic 700 30px "Titillium Web",sans-serif;letter-spacing:.03em;text-align:center}
+#lock p{margin:0;color:#b9c0c7;text-align:center;min-height:1.5em}
+.pdots{display:flex;gap:16px}.pdots i{width:16px;height:16px;border-radius:50%;border:2px solid #fff}.pdots i.on{background:#fff}
+.pdots.bad{animation:shake .3s}
+.pad{display:grid;grid-template-columns:repeat(3,76px);gap:14px}
+.pad button{height:76px;border-radius:50%;border:1px solid #ffffff30;background:#ffffff14;color:#fff;font:600 28px "Titillium Web",sans-serif;cursor:pointer}
+.pad button:active{background:#ffffff33}
+.pad .lo{border:0;background:none;font-size:15px;font-family:Inter,sans-serif}
+.forgot{border:0;background:none;color:#b9c0c7;text-decoration:underline;cursor:pointer;font-size:14px;min-height:44px}
+@media(max-width:600px){.car{grid-template-columns:minmax(0,1fr)}.dial{justify-self:center;width:230px;height:230px;margin-top:4px}.odo{justify-self:start;text-align:left}.odo .d{justify-content:flex-start}.odo .d span{width:30px;height:46px;font-size:32px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:6.5em minmax(0,1fr) auto}.brand{font-size:20px}}
+@media(max-width:380px){.skins{grid-template-columns:minmax(0,1fr)}.skin i{height:40px}}
 </style>
 </head>
 <body>
 <header class="hero"><div class="wrap">
-  <div class="bar"><span class="brand">CRAZY WORKS</span><select class="sel" id="carSel" aria-label="Vybrať auto" hidden></select><button class="ib" id="addCar" aria-label="Pridať auto" title="Pridať auto">+</button></div>
-  <div id="hero"><div class="welcome"><h1>Servisná knižka pre tvoje BMW</h1><p>Načítavam…</p></div></div>
+  <div class="bar"><span class="brand">CRAZY WORKS</span><select class="sel" id="carSel" aria-label="Vybrať auto" hidden></select><button class="ib" id="addCar" aria-label="Pridať auto" title="Pridať auto">+</button><button class="ib" id="gear" aria-label="Nastavenia" title="Nastavenia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>
+  <div id="hero"><div class="welcome"><h1>CRAZY WORKS</h1><p>Načítavam…</p></div></div>
 </div></header>
 <div class="stripe" aria-hidden="true"></div>
 <nav class="tabs wrap" id="tabs" role="tablist" hidden></nav>
@@ -131,6 +203,7 @@ dl.dt{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 12px;margin:0
 <button class="fab" id="fab" hidden>+ Pridať</button>
 <div id="sheet" hidden><div class="in" role="dialog" aria-modal="true"></div></div>
 <div id="lb" hidden><img alt="Fotka"></div>
+<div id="lock" hidden role="dialog" aria-modal="true" aria-label="Zadaj PIN"></div>
 <div id="toast" role="status" hidden></div>
 <script>
 {
@@ -146,11 +219,16 @@ const money=n=>eur.format(n||0);
 const num=(n,d=0)=>new Intl.NumberFormat('sk-SK',{maximumFractionDigits:d,minimumFractionDigits:d}).format(n||0);
 const N=v=>{const x=parseFloat(String(v??'').replace(/\s/g,'').replace(',','.'));return isFinite(x)?x:0};
 const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-const CATS=['Servis','Oprava','Úprava / tuning','Výkon / kódovanie','Pneumatiky a disky','Brzdy','Podvozok','Karoséria','Elektro','Iné'];
-const RTYPES=['Výmena oleja','Servis podľa CBS','Brzdová kvapalina','Mikrofilter','Sviečky','Olej v prevodovke / diferenciáli','Rozvody','Brzdy','STK','EK','Diaľničná známka','PZP','Havarijné poistenie','Prezutie','Iné'];
+const addM=(m)=>{const d=new Date();d.setMonth(d.getMonth()+m);return iso(d)};
+const bytes=b=>b<1024?b+' B':b<1048576?num(b/1024)+' kB':num(b/1048576,1)+' MB';
 const FUELS=['Benzín','Diesel','Plug-in hybrid','Mild hybrid','Elektro','LPG'];
 const SERIES=['rad 1','rad 2','rad 3','rad 4','rad 5','rad 6','rad 7','rad 8','X1','X2','X3','X4','X5','X6','X7','XM','Z4','i3','i4','i5','i7','iX','iX1','iX3','M2','M3','M4','M5','M8'];
 const MON=['jan','feb','mar','apr','máj','jún','júl','aug','sep','okt','nov','dec'];
+const SKINS=[['bmw','BMW','linear-gradient(90deg,#4fb4e6 0 33%,#24408f 0 66%,#e2231a 0)','#121417'],['dark','Tmavá','#f2f2f2','#111'],['light','Svetlá','#d4231b','#f2f3f5']];
+const DEFCFG={skin:'bmw',dial:'dial',dialMax:300,soonDays:30,soonKm:1000,defCar:'',shops:['CRAZY WORKS','TODOS'],pin:{on:false,h:''},
+  cats:['Servis','Oprava','Úprava / tuning','Výkon / kódovanie','Pneumatiky a disky','Brzdy','Podvozok','Karoséria','Elektro','Iné'],
+  rtypes:[{n:'Výmena oleja',m:12,km:15000},{n:'Servis podľa CBS',m:24,km:30000},{n:'Brzdová kvapalina',m:24,km:''},{n:'Mikrofilter',m:12,km:20000},{n:'Sviečky',m:'',km:60000},{n:'Olej v prevodovke / diferenciáli',m:'',km:60000},{n:'Rozvody',m:'',km:120000},{n:'Brzdy',m:'',km:''},{n:'STK',m:24,km:''},{n:'EK',m:24,km:''},{n:'Diaľničná známka',m:12,km:''},{n:'PZP',m:12,km:''},{n:'Havarijné poistenie',m:12,km:''},{n:'Prezutie',m:6,km:''},{n:'Iné',m:'',km:''}]};
+let CFG=JSON.parse(JSON.stringify(DEFCFG));
 const S={cars:[],logs:[],fuel:[],rems:[]};
 let car=null,tab='prehlad',q='',fcat='',backend='idb';
 try{car=localStorage.getItem('garaz-car')}catch(e){}
@@ -160,25 +238,22 @@ let idb=null;const PU={};
 const idbOpen=()=>new Promise((res,rej)=>{const r=indexedDB.open('garaz',1);r.onupgradeneeded=()=>{r.result.createObjectStore('kv');r.result.createObjectStore('photos')};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
 const tx=(st,mode,fn)=>new Promise((res,rej)=>{const t=idb.transaction(st,mode);const r=fn(t.objectStore(st));t.oncomplete=()=>res(r&&r.result);t.onerror=t.onabort=()=>rej(t.error)});
 const persist=c=>!idb?(saveLocal(),Promise.resolve()):tx('kv','readwrite',st=>st.put(S[c],c)).catch(e=>toast(e&&e.name==='QuotaExceededError'?'V telefóne už nie je miesto – zmaž staré fotky':'Uloženie zlyhalo'));
+function saveCfg(){try{localStorage.setItem('cw-skin',CFG.skin)}catch(e){}if(idb)return tx('kv','readwrite',st=>st.put(CFG,'cfg')).catch(()=>toast('Nastavenia sa nepodarilo uložiť'));try{localStorage.setItem('cw-cfg',JSON.stringify(CFG))}catch(e){}}
 const purl=p=>PU[p.id]||p.url||'';
 async function loadPhotos(){if(!idb)return;for(const l of S.logs)for(const p of l.photos||[]){if(PU[p.id])continue;try{const b=await tx('photos','readonly',st=>st.get(p.id));if(b)PU[p.id]=URL.createObjectURL(b)}catch(e){}}}
 const dropPhotos=ids=>{if(idb&&ids.length)tx('photos','readwrite',st=>ids.forEach(i=>st.delete(i))).catch(()=>{});ids.forEach(i=>{if(PU[i]){URL.revokeObjectURL(PU[i]);delete PU[i]}})};
-
 const LS='garaz-v1';
-/*legacy*/function loadLocal(){try{const d=JSON.parse(localStorage.getItem(LS)||'{}');for(const k in S)S[k]=Array.isArray(d[k])?d[k]:[]}catch(e){}}
+function loadLocal(){try{const d=JSON.parse(localStorage.getItem(LS)||'{}');for(const k in S)S[k]=Array.isArray(d[k])?d[k]:[]}catch(e){}}
 function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){toast('Prehliadač nemá miesto na uloženie')}}
 const clean=o=>JSON.parse(JSON.stringify(o));
-async function put(c,o){
-  o=clean(o);const i=S[c].findIndex(x=>x.id===o.id);if(i>=0)S[c][i]=o;else S[c].push(o);render();await persist(c);
-}
-async function del(c,id){
-  const x=S[c].find(y=>y.id===id);if(x&&x.photos)dropPhotos(x.photos.map(p=>p.id));
-  S[c]=S[c].filter(y=>y.id!==id);render();await persist(c);
-}
-
+async function put(c,o,quiet){o=clean(o);const i=S[c].findIndex(x=>x.id===o.id);if(i>=0)S[c][i]=o;else S[c].push(o);if(!quiet)render();await persist(c)}
+async function del(c,id){const x=S[c].find(y=>y.id===id);if(x&&x.photos)dropPhotos(x.photos.map(p=>p.id));S[c]=S[c].filter(y=>y.id!==id);render();await persist(c)}
+function applySkin(){document.documentElement.dataset.skin=CFG.skin;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=(SKINS.find(s=>s[0]===CFG.skin)||SKINS[0])[3]}
 
 /* ---------- derived ---------- */
+const cars=()=>S.cars.slice().sort((a,b)=>(a.ord??1e9)-(b.ord??1e9)||(a.created||'').localeCompare(b.created||''));
 const C=()=>S.cars.find(c=>c.id===car);
+const cname=c=>c.name||((c.make||'')+' '+(c.model||'')).trim()||'Auto';
 const lastBk=()=>{try{return localStorage.getItem('garaz-backup')||''}catch(e){return''}};
 const of=(k,cid)=>S[k].filter(x=>x.carId===cid);
 const cost=l=>N(l.parts)+N(l.labor);
@@ -186,8 +261,8 @@ function curKm(c){if(!c)return 0;return Math.max(N(c.km),...of('logs',c.id).map(
 function remState(r,km){
   if(r.done)return{s:'done',t:'Vybavené'};
   const p=[];let s='ok';
-  if(r.dueDate){const d=Math.round((pd(r.dueDate)-pd(today()))/864e5);p.push(d<0?`${-d} dní po termíne`:d===0?'dnes':`o ${d} dní`);if(d<0)s='late';else if(d<=30)s='soon'}
-  if(N(r.dueKm)){const k=N(r.dueKm)-km;p.push(k<0?`${num(-k)} km po`:`o ${num(k)} km`);if(k<0)s='late';else if(k<=1000&&s!=='late')s='soon'}
+  if(r.dueDate){const d=Math.round((pd(r.dueDate)-pd(today()))/864e5);p.push(d<0?`${-d} dní po termíne`:d===0?'dnes':`o ${d} dní`);if(d<0)s='late';else if(d<=N(CFG.soonDays))s='soon'}
+  if(N(r.dueKm)){const k=N(r.dueKm)-km;p.push(k<0?`${num(-k)} km po`:`o ${num(k)} km`);if(k<0)s='late';else if(k<=N(CFG.soonKm)&&s!=='late')s='soon'}
   return{s,t:p.join(' · ')||'bez termínu'};
 }
 function fuelStats(cid){
@@ -199,22 +274,25 @@ function fuelStats(cid){
 
 /* ---------- render ---------- */
 function render(){
-  if(!C())car=S.cars[0]?S.cars[0].id:null;
+  if(!C()){const all=cars(),a=all.filter(c=>!c.archived);car=(a[0]||all[0]||{}).id||null}
   try{car&&localStorage.setItem('garaz-car',car)}catch(e){}
-  const sel=$('#carSel');sel.hidden=!S.cars.length;
-  sel.innerHTML=S.cars.map(c=>`<option value="${esc(c.id)}"${c.id===car?' selected':''}>${esc(c.name||c.make+' '+c.model)}</option>`).join('');
+  const sel=$('#carSel'),all=cars(),act=all.filter(c=>!c.archived),arc=all.filter(c=>c.archived);sel.hidden=!all.length;
+  const op=c=>`<option value="${esc(c.id)}"${c.id===car?' selected':''}>${esc(cname(c))}</option>`;
+  sel.innerHTML=act.map(op).join('')+(arc.length?`<optgroup label="Archív">${arc.map(op).join('')}</optgroup>`:'');
   renderHero();spin();
-  $('#tabs').hidden=$('#fab').hidden=!car;
+  const set=tab==='nastavenia';
+  $('#tabs').hidden=!car;
   $('#tabs').innerHTML=[['prehlad','Prehľad'],['zaznamy','Záznamy'],['tankovanie','Tankovanie'],['pripomienky','Pripomienky'],['zaloha','Záloha']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('');
   $('#fab').textContent=tab==='tankovanie'?'+ Tankovanie':tab==='pripomienky'?'+ Pripomienka':'+ Záznam';
-  $('#fab').hidden=!car||tab==='zaloha';
+  $('#fab').hidden=!car||tab==='zaloha'||set;
   renderView();
 }
 function dial(km){
-  const MAX=300,v=Math.min(km/1000,MAX),A=t=>-120+240*t/MAX,P=(r,a)=>[(110+r*Math.sin(a*Math.PI/180)).toFixed(1),(110-r*Math.cos(a*Math.PI/180)).toFixed(1)];
-  let t='';for(let i=0;i<=60;i++){const a=A(i*5),mj=i%10===0,[x1,y1]=P(mj?80:87,a),[x2,y2]=P(94,a);t+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${i*5>=250?'#e2231a':'#cfd6de'}" stroke-width="${mj?3:1.2}"/>`;
-    if(mj){const[x,y]=P(66,a);t+=`<text x="${x}" y="${y}" fill="${i*5>=250?'#ff5a4f':'#e6ebf0'}" font-size="15" font-weight="700" font-style="italic" text-anchor="middle" dominant-baseline="middle">${i*5}</text>`}}
-  const[r1x,r1y]=P(98,A(250)),[r2x,r2y]=P(98,A(300)),dg=String(Math.round(km)).padStart(6,'0');
+  const MAX=N(CFG.dialMax)||300,ST={200:[25,5],300:[50,10],400:[50,10],500:[100,20]}[MAX]||[50,10],red=MAX-ST[0];
+  const v=Math.min(km/1000,MAX),A=t=>-120+240*t/MAX,P=(r,a)=>[(110+r*Math.sin(a*Math.PI/180)).toFixed(1),(110-r*Math.cos(a*Math.PI/180)).toFixed(1)];
+  let t='';for(let x=0;x<=MAX+1e-9;x+=ST[1]){const a=A(x),mj=Math.abs(x/ST[0]-Math.round(x/ST[0]))<1e-9,[x1,y1]=P(mj?80:87,a),[x2,y2]=P(94,a);t+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${x>=red?'#e2231a':'#cfd6de'}" stroke-width="${mj?3:1.2}"/>`;
+    if(mj){const[tx,ty]=P(66,a);t+=`<text x="${tx}" y="${ty}" fill="${x>=red?'#ff5a4f':'#e6ebf0'}" font-size="${MAX>=500?14:15}" font-weight="700" font-style="italic" text-anchor="middle" dominant-baseline="middle">${x}</text>`}}
+  const[r1x,r1y]=P(98,A(red)),[r2x,r2y]=P(98,A(MAX)),dg=String(Math.round(km)).padStart(6,'0');
   return`<div class="dial" role="img" aria-label="Stav tachometra ${num(km)} km"><svg viewBox="0 0 220 220">
   <defs><radialGradient id="dg" cx="50%" cy="38%"><stop offset="0" stop-color="#272c33"/><stop offset="1" stop-color="#07080a"/></radialGradient>
   <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a626c"/><stop offset=".5" stop-color="#1c2025"/><stop offset="1" stop-color="#3a4048"/></linearGradient></defs>
@@ -226,29 +304,28 @@ function dial(km){
   <g class="nd" style="transform:rotate(-120deg);transform-origin:110px 110px" data-a="${A(v).toFixed(1)}"><path d="M107.6 120 L110 24 L112.4 120 Z" fill="#ff3b2f"/></g>
   <circle cx="110" cy="110" r="11" fill="#1b1f24" stroke="#4a525b" stroke-width="2"/></svg></div>`;
 }
+function odo(km){let lead=true;const d=String(Math.round(km)).padStart(6,'0').split('');
+  return`<div class="odo"><div class="d" aria-label="${num(km)} km">${d.map((x,i)=>{if(x!=='0'||i===5)lead=false;return`<span class="${lead?'z':''}">${x}</span>`}).join('')}</div><small>najvyšší zapísaný stav tachometra, km</small></div>`}
 function spin(){const n=document.querySelector('.dial .nd');if(n)requestAnimationFrame(()=>requestAnimationFrame(()=>n.style.transform=`rotate(${n.dataset.a}deg)`))}
 function renderHero(){
   const c=C();
-  if(!c){$('#hero').innerHTML=`<div class="welcome"><h1>Servisná knižka pre tvoje BMW</h1><p>Zapisuj servis, opravy, úpravy a tuning, tankovanie a termíny STK či výmeny oleja – pre jedno auto aj celú garáž. Začni tým, že pridáš svoje prvé auto.</p><p><button class="btn pri" data-act="newCar">Pridať prvé auto</button></p></div>`;return}
+  if(!c){$('#hero').innerHTML=`<div class="welcome"><h1>CRAZY WORKS</h1><p>Servisná knižka pre tvoje autá: servis, opravy, úpravy a tuning, tankovanie a termíny STK či výmeny oleja. Začni tým, že pridáš svoje prvé auto.</p><p><button class="btn pri" data-act="newCar">Pridať prvé auto</button></p></div>`;return}
   const km=curKm(c),L=of('logs',c.id),y=String(new Date().getFullYear()),fs=fuelStats(c.id);
   const yr=L.filter(l=>(l.date||'').startsWith(y)).reduce((s,l)=>s+cost(l),0)+of('fuel',c.id).filter(f=>(f.date||'').startsWith(y)).reduce((s,f)=>s+N(f.price),0);
   const tot=L.reduce((s,l)=>s+cost(l),0);
-  
-  const rs=of('rems',c.id).map(r=>remState(r,km)).filter(x=>x.s==='late'||x.s==='soon');
-  const late=rs.filter(x=>x.s==='late').length;
+  const rs=of('rems',c.id).map(r=>remState(r,km)).filter(x=>x.s==='late'||x.s==='soon'),late=rs.filter(x=>x.s==='late').length;
   $('#hero').innerHTML=`<div class="car"><div>
     ${c.plate?`<div class="plate"><span class="eu">SK</span><b>${esc(c.plate)}</b></div>`:''}
-    <h1>${esc(c.name||((c.make||'')+' '+(c.model||'')))}</h1>
+    <h1>${esc(cname(c))}${c.archived?'<span class="arch">Archív</span>':''}</h1>
     <p class="sub">${esc([c.name?[c.make,c.model].filter(Boolean).join(' '):'',c.chassis,c.engine,c.year,c.fuel,c.vin&&'VIN '+c.vin].filter(Boolean).join(' · '))} <button class="btn sm" data-act="editCar" style="margin-left:6px">Upraviť</button></p></div>
-    ${dial(km)}</div>
+    ${CFG.dial==='digital'?odo(km):dial(km)}</div>
     <div class="kpis"><div><b>${money(yr)}</b><span>Výdavky ${y} vrátane paliva</span></div><div><b>${money(tot)}</b><span>Opravy a úpravy spolu</span></div><div><b>${fs.avg?num(fs.avg,1)+' l':'–'}</b><span>Ø spotreba / 100 km</span></div><div><b>${L.length}</b><span>${L.length===1?'záznam':L.length>1&&L.length<5?'záznamy':'záznamov'} v knižke</span></div></div>
-    ${(S.logs.length+S.fuel.length>=5&&(!lastBk()||(pd(today())-pd(lastBk()))/864e5>30))?`<button class="alert soon" data-tab="zaloha">Viac ako mesiac bez zálohy – stiahni si ju</button>`:''}
     ${rs.length?`<button class="alert ${late?'':'soon'}" data-tab="pripomienky">${late?`${late} ${late===1?'termín je':'termíny sú'} po splatnosti`:`${rs.length} ${rs.length===1?'termín sa blíži':'termíny sa blížia'}`} – zobraziť pripomienky</button>`:''}`;
 }
 function logItem(l){
   const d=l.date?pd(l.date):null;
   return`<button class="item" data-open="log" data-id="${esc(l.id)}"><div class="date"><b>${d?d.getDate():'–'}</b><span>${d?MON[d.getMonth()]+' '+d.getFullYear():''}</span></div>
-  <h3>${esc(l.title||l.cat)}</h3><div class="amt">${money(cost(l))}${(l.photos||[]).length?`<small>${l.photos.length} ${l.photos.length===1?'fotka':'fotky'}</small>`:''}</div>
+  <h3>${esc(l.title||l.cat)}</h3><div class="amt">${money(cost(l))}${(l.photos||[]).length?`<small>${l.photos.length} ${l.photos.length===1?'fotka':l.photos.length<5?'fotky':'fotiek'}</small>`:''}</div>
   <div class="meta"><span class="tag">${esc(l.cat||'Iné')}</span>${N(l.km)?num(l.km)+' km':''}${l.shop?' · '+esc(l.shop):''}</div></button>`;
 }
 function remItem(r,km){
@@ -257,28 +334,35 @@ function remItem(r,km){
   <h3>${esc(r.title||r.type)}</h3><div class="amt"><span class="st ${st.s}">${st.s==='late'?'Po termíne':st.s==='soon'?'Čoskoro':st.s==='done'?'Vybavené':'V poriadku'}</span></div>
   <div class="meta">${esc(st.t)}${N(r.dueKm)?' · pri '+num(r.dueKm)+' km':''}${r.everyM||r.everyKm?' · opakuje sa':''}</div></button>`;
 }
+function bkWarn(){
+  if(!S.logs.length&&!S.fuel.length)return'';
+  const lb=lastBk(),days=lb?Math.round((pd(today())-pd(lb))/864e5):null;
+  if(lb&&days<30)return'';
+  return`<p class="bkw"><button data-tab="zaloha">${lb?`Posledná záloha je stará ${days} dní – stiahni si novú.`:'Ešte nemáš stiahnutú žiadnu zálohu – stiahni si ju.'}</button></p>`;
+}
 function renderView(){
   const v=$('#view'),c=C();
+  if(tab==='nastavenia'){renderSettings();return}
   if(!c){v.innerHTML='';return}
   const km=curKm(c),L=of('logs',c.id).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||N(b.km)-N(a.km));
   if(tab==='prehlad'){
     const R=of('rems',c.id).filter(r=>!r.done).sort((a,b)=>({late:0,soon:1,ok:2}[remState(a,km).s]-{late:0,soon:1,ok:2}[remState(b,km).s])||(a.dueDate||'9').localeCompare(b.dueDate||'9')).slice(0,3);
     const by={};L.forEach(l=>by[l.cat||'Iné']=(by[l.cat||'Iné']||0)+cost(l));
     const fs=fuelStats(c.id);if(fs.spent)by['Palivo']=fs.spent;
-    const cats=Object.entries(by).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]),mx=Math.max(1,...cats.map(e=>e[1]));
+    const cs=Object.entries(by).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]),mx=Math.max(1,...cs.map(e=>e[1]));
     const yrs={};L.forEach(l=>{const y=(l.date||'').slice(0,4);if(y)yrs[y]=(yrs[y]||0)+cost(l)});of('fuel',c.id).forEach(f=>{const y=(f.date||'').slice(0,4);if(y)yrs[y]=(yrs[y]||0)+N(f.price)});
     const ys=Object.entries(yrs).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,6),my=Math.max(1,...ys.map(e=>e[1]));
-    v.innerHTML=`<h2>Najbližšie termíny</h2>${R.length?`<div class="list">${R.map(r=>remItem(r,km)).join('')}</div>`:`<div class="empty">Žiadne pripomienky. <br><button class="btn sm" data-act="newRem" style="margin-top:10px">Pridať STK, olej, poistenie…</button></div>`}
+    v.innerHTML=`${bkWarn()}<h2>Najbližšie termíny</h2>${R.length?`<div class="list">${R.map(r=>remItem(r,km)).join('')}</div>`:`<div class="empty">Žiadne pripomienky. <br><button class="btn sm" data-act="newRem" style="margin-top:10px">Pridať STK, olej, poistenie…</button></div>`}
     <h2>Posledné záznamy</h2>${L.length?`<div class="list">${L.slice(0,5).map(logItem).join('')}</div>${L.length>5?`<p><button class="btn sm" data-tab="zaznamy">Všetky záznamy (${L.length})</button></p>`:''}`:`<div class="empty">Zatiaľ žiadna oprava ani úprava.<br><button class="btn sm pri" data-act="newLog" style="margin-top:10px">Pridať prvý záznam</button></div>`}
-    ${cats.length?`<h2>Kam idú peniaze</h2><div class="rows">${cats.map(([k,n])=>`<div class="row"><span>${esc(k)}</span><div class="tr"><i style="width:${(n/mx*100).toFixed(1)}%"></i></div><b>${money(n)}</b></div>`).join('')}</div>
-    <h2>Výdavky po rokoch</h2><div class="rows">${ys.map(([k,n])=>`<div class="row"><span>${esc(k)}</span><div class="tr"><i style="width:${(n/my*100).toFixed(1)}%;background:linear-gradient(90deg,#3a4250,var(--lb))"></i></div><b>${money(n)}</b></div>`).join('')}</div>
+    ${cs.length?`<h2>Kam idú peniaze</h2><div class="rows">${cs.map(([k,n])=>`<div class="row"><span>${esc(k)}</span><div class="tr"><i style="width:${(n/mx*100).toFixed(1)}%"></i></div><b>${money(n)}</b></div>`).join('')}</div>
+    <h2>Výdavky po rokoch</h2><div class="rows">${ys.map(([k,n])=>`<div class="row"><span>${esc(k)}</span><div class="tr"><i class="y" style="width:${(n/my*100).toFixed(1)}%"></i></div><b>${money(n)}</b></div>`).join('')}</div>
     ${km>N(c.km)&&N(c.km)>0?`<p class="foot">Od zaradenia do appky si najazdil ${num(km-N(c.km))} km, opravy ťa stáli ${money(L.reduce((s,l)=>s+cost(l),0)/(km-N(c.km)))} na km.</p>`:''}`:''}`;
   }else if(tab==='zaznamy'){
-    const ql=q.toLowerCase();
+    const ql=q.toLowerCase(),used=[...new Set([...CFG.cats,...L.map(l=>l.cat).filter(Boolean)])];
     const F=L.filter(l=>(!fcat||l.cat===fcat)&&(!ql||[l.title,l.shop,l.partsList,l.notes,l.cat].join(' ').toLowerCase().includes(ql)));
     const groups={};F.forEach(l=>{const y=(l.date||'????').slice(0,4);(groups[y]=groups[y]||[]).push(l)});
-    v.innerHTML=`<div class="tools"><input type="search" id="q" placeholder="Hľadať: brzdy, Bosch, servis…" value="${esc(q)}" aria-label="Hľadať" class="f" style="min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--field);font-size:16px"></div>
-    <div class="chips">${['',...CATS].map(k=>`<button data-cat="${esc(k)}" aria-pressed="${fcat===k}">${k||'Všetko'}</button>`).join('')}</div>
+    v.innerHTML=`<div class="tools"><input type="search" id="q" class="in2" placeholder="Hľadať: brzdy, Bilstein, servis…" value="${esc(q)}" aria-label="Hľadať"></div>
+    <div class="chips">${['',...used].map(k=>`<button data-cat="${esc(k)}" aria-pressed="${fcat===k}">${esc(k||'Všetko')}</button>`).join('')}</div>
     ${F.length?Object.keys(groups).sort().reverse().map(y=>`<div class="yr"><span>${esc(y)}</span><span>${money(groups[y].reduce((s,l)=>s+cost(l),0))}</span></div><div class="list">${groups[y].map(logItem).join('')}</div>`).join(''):`<div class="empty">${L.length?'Nič nezodpovedá hľadaniu.':'Zatiaľ žiadne záznamy. Pridaj prvú opravu tlačidlom vpravo dole.'}</div>`}`;
   }else if(tab==='tankovanie'){
     const fs=fuelStats(c.id),F=of('fuel',c.id).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||N(b.km)-N(a.km));
@@ -287,38 +371,106 @@ function renderView(){
     <h2>História</h2>${F.length?`<div class="list">${F.map(f=>{const d=f.date?pd(f.date):null;return`<button class="item" data-open="fuel" data-id="${esc(f.id)}"><div class="date"><b>${d?d.getDate():'–'}</b><span>${d?MON[d.getMonth()]+' '+d.getFullYear():''}</span></div><h3>${num(N(f.liters),2)} l${f.full?' · do plna':''}</h3><div class="amt">${money(N(f.price))}<small>${fs.per[f.id]?num(fs.per[f.id],1)+' l/100':''}</small></div><div class="meta">${num(f.km)} km${N(f.liters)?' · '+money(N(f.price)/N(f.liters))+'/l':''}${f.station?' · '+esc(f.station):''}</div></button>`}).join('')}</div>`:`<div class="empty">Zatiaľ žiadne tankovanie.</div>`}`;
   }else if(tab==='pripomienky'){
     const R=of('rems',c.id),open=R.filter(r=>!r.done).sort((a,b)=>(a.dueDate||'9').localeCompare(b.dueDate||'9')),done=R.filter(r=>r.done);
-    v.innerHTML=`<p class="foot" style="margin-top:0">Termíny sa porovnávajú s dnešným dátumom a s najvyšším zapísaným stavom km (${num(km)} km). Upozornenie uvidíš tu a v hlavičke pri otvorení appky.</p>
+    v.innerHTML=`<p class="foot" style="margin-top:0">Termíny sa porovnávajú s dnešným dátumom a s najvyšším zapísaným stavom km (${num(km)} km). „Čoskoro“ znamená do ${num(CFG.soonDays)} dní alebo ${num(CFG.soonKm)} km – zmeníš v nastaveniach.</p>
     ${open.length?`<div class="list">${open.map(r=>remItem(r,km)).join('')}</div>`:`<div class="empty">Žiadne aktívne pripomienky.</div>`}
     ${done.length?`<h2>Vybavené</h2><div class="list">${done.map(r=>remItem(r,km)).join('')}</div>`:''}`;
   }else{
-    v.innerHTML=`<h2>Export</h2><div class="card"><p>Stiahni si záznamy ako tabuľku (otvoríš v Exceli či Numbers) alebo celú zálohu všetkých áut.</p><div class="tools">
+    v.innerHTML=`<h2>Export</h2><div class="card"><p>Stiahni si záznamy ako tabuľku (otvoríš v Exceli či Numbers) alebo celú zálohu všetkých áut aj s nastaveniami.</p><div class="tools">
       <button class="btn" data-act="csvLogs">Opravy (CSV)</button><button class="btn" data-act="csvFuel">Tankovanie (CSV)</button><button class="btn pri" data-act="json">Celá záloha (JSON)</button></div>
-      <p class="foot" style="margin:0">Na iPhone sa otvorí ponuka zdieľania – zvoľ „Uložiť do Súborov“. Celá záloha obsahuje aj fotky.</p></div>
-    <h2>Obnova zo zálohy</h2><div class="card"><p>Nahraj súbor zálohy (.json). Záznamy s rovnakým ID sa prepíšu, ostatné ostanú.</p><label class="btn">Vybrať súbor zálohy<input type="file" id="imp" accept=".json,application/json" hidden></label></div>
-    <p class="foot">Všetky dáta a fotky sú uložené len v tomto telefóne, nikam sa neodosielajú a appka funguje aj bez internetu. ${lastBk()?'Posledná záloha: '+fd(lastBk())+'.':'Zatiaľ si nestiahol žiadnu zálohu.'} Zálohu si sťahuj pravidelne – keď vymažeš appku z plochy alebo dáta Safari, záznamy sa stratia.</p>`;
+      <p class="foot" style="margin:0">Na iPhone sa otvorí ponuka zdieľania – zvoľ „Uložiť do Súborov“. Záloha obsahuje aj fotky. Zálohu jedného auta stiahneš v Nastaveniach → Úložisko.</p></div>
+    <h2>Obnova zo zálohy</h2><div class="card"><p>Nahraj súbor zálohy (.json) – celú alebo zálohu jedného auta. Záznamy s rovnakým ID sa prepíšu, ostatné ostanú.</p><label class="btn">Vybrať súbor zálohy<input type="file" id="imp" accept=".json,application/json" hidden></label></div>
+    <p class="foot">Všetky dáta a fotky sú uložené len v tomto telefóne, nikam sa neodosielajú a appka funguje aj bez internetu. ${lastBk()?'Posledná záloha: '+fd(lastBk())+'.':'Zatiaľ si nestiahol žiadnu zálohu.'} Keď vymažeš appku z plochy alebo dáta Safari, záznamy sa stratia – preto si zálohu sťahuj aspoň raz za mesiac.</p>`;
   }
 }
 
+/* ---------- settings ---------- */
+function renderSettings(){
+  const all=cars(),v=$('#view');
+  const list=(arr,key,ph)=>arr.map((x,i)=>`<div class="srow"><input class="in2" value="${esc(x)}" data-${key}-edit="${i}" aria-label="${ph} ${i+1}"><button class="ico" data-${key}-del="${i}" aria-label="Zmazať ${esc(x)}">×</button></div>`).join('')+`<div class="srow"><input class="in2" id="${key}-new" placeholder="${ph}"><button class="btn sm" data-act="${key}-add">Pridať</button></div>`;
+  v.innerHTML=`<div class="sback"><button class="btn sm" data-tab="prehlad">‹ Späť</button><h2>Nastavenia</h2></div>
+  <div class="sec"><h3>Vzhľad</h3><div class="skins">${SKINS.map(([k,l,sw,bg])=>`<button class="skin" data-skin="${k}" aria-pressed="${CFG.skin===k}"><i style="background:${bg};--sw:${sw}"></i><span>${l}</span></button>`).join('')}</div>
+    <div class="card" style="margin-top:12px"><div class="srow"><span class="nm">Stav km v hlavičke</span><div class="seg"><button data-dmode="dial" aria-pressed="${CFG.dial!=='digital'}">Budík</button><button data-dmode="digital" aria-pressed="${CFG.dial==='digital'}">Digitálne</button></div></div>
+    ${CFG.dial!=='digital'?`<div class="srow"><span class="nm">Rozsah budíka<small>tisíc km na stupnici</small></span><div class="seg">${[200,300,400,500].map(n=>`<button data-dmax="${n}" aria-pressed="${N(CFG.dialMax)===n}">${n}</button>`).join('')}</div></div>`:''}</div></div>
+  <div class="sec"><h3>Autá</h3><div class="card">${all.length?all.map((c,i)=>`<div class="srow"><span class="nm">${esc(cname(c))}<small>${c.archived?'archivované':CFG.defCar===c.id?'otvorí sa pri spustení':(c.plate?esc(c.plate):'&nbsp;')}</small></span>
+      <button class="ico" data-cup="${esc(c.id)}" aria-label="Posunúť vyššie"${i?'':' disabled'}>↑</button><button class="ico" data-cdown="${esc(c.id)}" aria-label="Posunúť nižšie"${i<all.length-1?'':' disabled'}>↓</button>
+      <button class="ico" data-cdef="${esc(c.id)}" aria-pressed="${CFG.defCar===c.id}" aria-label="Predvolené auto" title="Predvolené auto"${c.archived?' disabled':''}>★</button>
+      <button class="btn sm" data-carch="${esc(c.id)}">${c.archived?'Obnoviť':'Archivovať'}</button></div>`).join(''):'<p style="margin:0;color:var(--mut)">Zatiaľ nemáš žiadne auto.</p>'}
+    <p class="foot" style="margin:10px 0 0">★ = auto, ktoré sa otvorí pri spustení appky. Archivované (predané) autá sú v zozname áut dole pod „Archív“ a ich história zostane.</p></div></div>
+  <div class="sec"><h3>Kategórie záznamov</h3><div class="card">${list(CFG.cats,'cat','Nová kategória')}<p class="foot" style="margin:10px 0 0">Premenovanie sa prepíše aj v existujúcich záznamoch.</p></div></div>
+  <div class="sec"><h3>Pripomienky</h3><div class="card">
+    <div class="srow"><span class="nm">Upozorniť „Čoskoro“</span><input class="in2 n" inputmode="numeric" data-cfg="soonDays" value="${esc(CFG.soonDays)}" aria-label="Dní vopred"><span class="lbl">dní</span><input class="in2 n" inputmode="numeric" data-cfg="soonKm" value="${esc(CFG.soonKm)}" aria-label="Km vopred"><span class="lbl">km</span></div></div>
+    <p class="foot" style="margin:14px 0 8px">Typy a predvolené intervaly – pri novej pripomienke sa podľa typu predvyplní termín aj opakovanie.</p>
+    <div class="card">${CFG.rtypes.map((r,i)=>`<div class="srow rt"><input class="in2" value="${esc(r.n)}" data-rt="${i}" data-f="n" aria-label="Názov typu"><input class="in2 n" inputmode="numeric" value="${esc(r.m)}" data-rt="${i}" data-f="m" placeholder="–" aria-label="Mesiace"><span class="lbl">mes.</span><input class="in2 n" inputmode="numeric" value="${esc(r.km)}" data-rt="${i}" data-f="km" placeholder="–" aria-label="Kilometre"><span class="lbl">km</span><button class="ico" data-rtdel="${i}" aria-label="Zmazať typ">×</button></div>`).join('')}
+    <div class="srow"><input class="in2" id="rt-new" placeholder="Nový typ, napr. Olej v diferenciáli"><button class="btn sm" data-act="rt-add">Pridať</button></div></div></div>
+  <div class="sec"><h3>Obľúbené servisy</h3><div class="card">${list(CFG.shops,'shop','Nový servis')}<p class="foot" style="margin:10px 0 0">Pri zázname ich vyberieš jedným ťuknutím.</p></div></div>
+  <div class="sec"><h3>Zámok PIN kódom</h3><div class="card"><div class="srow"><span class="nm">Pýtať PIN pri otvorení<small>aj po návrate do appky po 1 minúte</small></span><label class="sw"><input type="checkbox" id="pinOn"${CFG.pin.on?' checked':''} aria-label="Zámok PIN kódom"><i></i></label></div>
+    ${CFG.pin.on?'<div class="srow"><span class="nm">PIN kód</span><button class="btn sm" data-act="pin-change">Zmeniť PIN</button></div>':''}
+    <p class="foot" style="margin:10px 0 0">Zámok chráni appku pred zvedavými očami. Ak PIN zabudneš, appku odomkneš len vymazaním dát – maj preto zálohu.</p></div></div>
+  <div class="sec"><h3>Úložisko</h3><div class="card" id="stor"><p style="margin:0;color:var(--mut)">Počítam…</p></div></div>
+  <p class="foot">CRAZY WORKS · servisná knižka · dáta len v tomto telefóne</p>`;
+  storageInfo();
+}
+async function storageInfo(){
+  const box=$('#stor');if(!box)return;
+  const enc=o=>new Blob([JSON.stringify(o)]).size;let total=0;const rows=[];
+  for(const c of cars()){
+    const L=of('logs',c.id);let ph=0,pn=0;
+    for(const l of L)for(const p of l.photos||[]){pn++;try{const b=idb&&await tx('photos','readonly',st=>st.get(p.id));if(b)ph+=b.size}catch(e){}}
+    const d=enc(c)+enc(L)+enc(of('fuel',c.id))+enc(of('rems',c.id));total+=d+ph;
+    rows.push(`<div class="srow"><span class="nm">${esc(cname(c))}<small>záznamy ${bytes(d)} · ${pn} ${pn===1?'fotka':pn>1&&pn<5?'fotky':'fotiek'} ${bytes(ph)}</small></span><b style="white-space:nowrap">${bytes(d+ph)}</b><button class="btn sm" data-cexp="${esc(c.id)}">Export auta</button></div>`);
+  }
+  let est='';try{if(navigator.storage&&navigator.storage.estimate){const e=await navigator.storage.estimate();if(e.quota)est=` · voľné miesto pre appku ${bytes(Math.max(0,e.quota-e.usage))}`}}catch(e){}
+  if(!$('#stor'))return;
+  box.innerHTML=`<div class="srow"><span class="nm">Spolu<small>autá, záznamy a fotky${est}</small></span><b>${bytes(total)}</b></div>${rows.join('')}
+  <p class="foot" style="margin:10px 0 0">„Export auta“ stiahne zálohu jedného auta aj s fotkami. Obnovíš ju kedykoľvek v záložke Záloha → Obnova zo zálohy, aj keď auto medzitým zmažeš.</p>`;
+}
+function setCfg(fn){fn(CFG);saveCfg();render()}
+
+/* ---------- PIN ---------- */
+async function hashPin(p){const s='crazyworks:'+p;try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){let h=5381;for(const ch of s)h=(h*33^ch.charCodeAt(0))>>>0;return'f'+h.toString(16)}}
+function pinPad({title,msg='',cancel,onPin,forgot}){
+  const L=$('#lock');let v='';L.hidden=false;document.body.classList.add('lock');
+  const draw=()=>{L.innerHTML=`<h2>${esc(title)}</h2><div class="pdots" id="pdots">${[0,1,2,3].map(i=>`<i class="${i<v.length?'on':''}"></i>`).join('')}</div><p id="pmsg">${esc(msg)}</p>
+    <div class="pad">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-k="${n}">${n}</button>`).join('')}<button class="lo" data-k="c">${cancel?'Zrušiť':''}</button><button data-k="0">0</button><button class="lo" data-k="b" aria-label="Zmazať číslicu">⌫</button></div>
+    ${forgot?'<button class="forgot" data-k="f">Zabudol som PIN</button>':''}`};
+  draw();
+  L.onclick=async e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;
+    if(k==='b'){v=v.slice(0,-1);draw();return}
+    if(k==='c'){if(cancel){closePad();cancel()}return}
+    if(k==='f'){forgotPin();return}
+    if(v.length<4){v+=k;draw()}
+    if(v.length===4){const r=await onPin(v);if(r===false){msg='Nesprávny PIN';v='';draw();const d=$('#pdots');d.classList.add('bad')}else if(typeof r==='string'){msg=r;v='';draw()}}};
+}
+function closePad(){const L=$('#lock');L.hidden=true;L.innerHTML='';L.onclick=null;if($('#sheet').hidden)document.body.classList.remove('lock')}
+function lockApp(){if(!CFG.pin.on||!CFG.pin.h||!$('#lock').hidden)return;pinPad({title:'CRAZY WORKS',msg:'Zadaj PIN',forgot:true,onPin:async p=>{if(await hashPin(p)===CFG.pin.h){closePad();return true}return false}})}
+function newPin(done,cancel){let first='';pinPad({title:'Nový PIN',msg:'Zadaj 4-miestny PIN',cancel,onPin:async p=>{if(!first){first=p;return'Zadaj PIN ešte raz'}if(p!==first){first='';return'PIN sa nezhoduje, skús znova'}CFG.pin={on:true,h:await hashPin(p)};saveCfg();closePad();done&&done();return true}})}
+function checkPin(title,done,cancel){pinPad({title,msg:'Zadaj súčasný PIN',cancel,onPin:async p=>{if(await hashPin(p)===CFG.pin.h){closePad();done();return true}return false}})}
+function forgotPin(){const L=$('#lock');let arm=false;
+  L.innerHTML=`<h2>Zabudnutý PIN</h2><p style="max-width:24em">Appku odomkneš len tak, že z nej vymažeš všetky dáta. Potom ich obnovíš zo zálohy (Záloha → Obnova zo zálohy).</p>
+  <button class="btn danger" id="wipe" style="background:#ffffff14;border-color:#ffffff30">Vymazať všetky dáta</button><button class="forgot" id="wback">Späť na zadanie PIN</button>`;
+  L.onclick=async e=>{if(e.target.id==='wback'){closePad();lockApp()}else if(e.target.id==='wipe'){if(!arm){arm=true;e.target.textContent='Naozaj? Všetko sa vymaže';e.target.classList.add('arm')}else await wipeAll()}}}
+async function wipeAll(){try{if(idb){await tx('kv','readwrite',st=>st.clear());await tx('photos','readwrite',st=>st.clear())}['garaz-v1','garaz-car','garaz-backup','cw-cfg'].forEach(k=>localStorage.removeItem(k))}catch(e){}location.reload()}
+
 /* ---------- sheet & forms ---------- */
 function openSheet(h){$('#sheet .in').innerHTML=h;$('#sheet').hidden=false;document.body.classList.add('lock')}
-function closeSheet(){$('#sheet').hidden=true;document.body.classList.remove('lock')}
+function closeSheet(){$('#sheet').hidden=true;if($('#lock').hidden)document.body.classList.remove('lock')}
 function fld(f,v){
   const id='f_'+f.k,cls='f'+(f.h?' h':'')+(f.t==='check'?' ck':''),req=f.r?' *':'';
   v=v??(f.d!==undefined?f.d:'');
   if(f.t==='hint')return`<p class="hint">${f.l}</p>`;
   if(f.t==='check')return`<div class="${cls}"><input type="checkbox" id="${id}"${v?' checked':''}><label for="${id}">${f.l}</label></div>`;
-  if(f.t==='select')return`<div class="${cls}"><label for="${id}">${f.l}${req}</label><select id="${id}">${f.o.map(o=>`<option${o===v?' selected':''}>${esc(o)}</option>`).join('')}</select></div>`;
+  if(f.t==='select'){const o=f.o.includes(v)||v===''?f.o:[...f.o,v];return`<div class="${cls}"><label for="${id}">${f.l}${req}</label><select id="${id}">${o.map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select></div>`}
   if(f.t==='area')return`<div class="${cls}"><label for="${id}">${f.l}</label><textarea id="${id}" placeholder="${esc(f.p||'')}">${esc(v)}</textarea></div>`;
-  return`<div class="${cls}"><label for="${id}">${f.l}${req}</label><input id="${id}" type="${f.t==='num'?'text':f.t||'text'}"${f.t==='num'?' inputmode="decimal"':''} value="${esc(v)}" placeholder="${esc(f.p||'')}" autocomplete="off"${f.list?` list="dl_${f.list}"`:''}>${f.list?`<datalist id="dl_${f.list}">${SERIES.map(x=>`<option value="${esc(x)}">`).join('')}</datalist>`:''}</div>`;
+  return`<div class="${cls}"><label for="${id}">${f.l}${req}</label><input id="${id}" type="${f.t==='num'?'text':f.t||'text'}"${f.t==='num'?' inputmode="decimal"':''} value="${esc(v)}" placeholder="${esc(f.p||'')}" autocomplete="off"${f.list?` list="dl_${f.k}"`:''}>${f.list?`<datalist id="dl_${f.k}">${f.list.map(x=>`<option value="${esc(x)}">`).join('')}</datalist>`:''}${f.chips&&f.chips.length?`<div class="qp">${f.chips.map(x=>`<button type="button" data-fill="${id}" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>`:''}</div>`;
 }
-function form({title,fields,val={},photos,onSave,onDel}){
+function form({title,fields,val={},photos,onSave,onDel,onOpen}){
   let ph=[...(val.photos||[])],busy=0;
   openSheet(`<div class="sh"><h2>${esc(title)}</h2><button class="x" data-close aria-label="Zavrieť">×</button></div><form id="frm" novalidate><div class="fg">${fields.map(f=>fld(f,val[f.k])).join('')}</div>
   ${photos?`<div class="thumbs" id="th"></div>${!idb?'<p class="hint">Fotky sa v tomto prehliadači nedajú uložiť.</p>':`<label class="btn">📷 Pridať fotky bločkov / opravy<input type="file" id="pf" accept="image/*" multiple hidden></label>`}`:''}
   <div class="acts">${onDel?'<button type="button" class="btn danger" id="fdel">Zmazať</button>':''}<span class="sp"></span><button type="button" class="btn" data-close>Zrušiť</button><button class="btn pri" id="fsave">Uložiť</button></div></form>`);
   const th=()=>{const t=$('#th');if(t)t.innerHTML=ph.map((p,i)=>`<div class="t"><img src="${esc(purl(p))}" alt="Fotka ${i+1}" data-lb="${esc(purl(p))}"><button type="button" class="rm" data-rm="${i}" aria-label="Odstrániť fotku">×</button></div>`).join('')+(busy?`<div class="t" style="display:grid;place-items:center;font-size:13px;color:var(--mut)">Nahrávam ${busy}…</div>`:'')};th();
   const fr=$('#frm');
-  fr.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){ph.splice(+r.dataset.rm,1);th()}});
+  fr.addEventListener('click',e=>{const r=e.target.closest('[data-rm]');if(r){ph.splice(+r.dataset.rm,1);th()}const q=e.target.closest('[data-fill]');if(q){$('#'+q.dataset.fill).value=q.dataset.v}});
   const pf=$('#pf');if(pf)pf.addEventListener('change',async()=>{const files=[...pf.files];pf.value='';busy+=files.length;th();
     for(const file of files){try{ph.push(await savePhoto(file))}catch(e){toast('Fotku sa nepodarilo uložiť')}busy--;th()}});
   const del=$('#fdel');if(del)del.addEventListener('click',()=>{if(del.classList.contains('arm')){onDel();closeSheet()}else{del.classList.add('arm');del.textContent='Naozaj zmazať?'}});
@@ -328,6 +480,7 @@ function form({title,fields,val={},photos,onSave,onDel}){
       const bad=f.r&&(o[f.k]===''||o[f.k]===0&&f.t==='num'&&f.nz);el.closest('.f').classList.toggle('bad',!!bad);if(bad)ok=false}
     if(!ok){toast('Vyplň označené polia');return}
     if(photos)o.photos=ph;if(onSave(o)===false)return;closeSheet()});
+  onOpen&&onOpen();
 }
 async function savePhoto(file){
   const bmp=await createImageBitmap(file),k=Math.min(1,1600/Math.max(bmp.width,bmp.height));
@@ -335,12 +488,12 @@ async function savePhoto(file){
   const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.82)),id=nid();
   await tx('photos','readwrite',st=>st.put(b,id));PU[id]=URL.createObjectURL(b);return{id};
 }
-const carF=[{k:'name',l:'Prezývka / názov',p:'napr. 330d Touring'},{k:'plate',l:'ŠPZ',p:'BA123XY',h:1},{k:'year',l:'Rok výroby',t:'num',h:1},{k:'make',l:'Značka',r:1,h:1,d:'BMW'},{k:'model',l:'Model / rad',h:1,p:'rad 3',list:'series'},{k:'chassis',l:'Karoséria / kód',h:1,p:'G20, F31, E46…'},{k:'engine',l:'Motor',h:1,p:'B57, N47, S58…'},{k:'fuel',l:'Palivo',t:'select',o:FUELS,h:1},{k:'km',l:'Aktuálny stav km',t:'num',h:1},{k:'vin',l:'VIN'},{k:'notes',l:'Poznámky',t:'area',p:'olej 0W-30 LL-04, pneumatiky 225/45 R18 RFT…'}];
-function carForm(c){form({title:c?'Upraviť auto':'Nové auto',fields:carF,val:c||{},onSave:o=>{const n={...(c||{id:nid(),created:today()}),...o,plate:(o.plate||'').toUpperCase()};put('cars',n);car=n.id;if(!c)tab='prehlad';render()},
-  onDel:c&&(()=>{['logs','fuel','rems'].forEach(k=>of(k,c.id).forEach(x=>del(k,x.id)));del('cars',c.id);toast('Auto zmazané')})})}
+function carForm(c){form({title:c?'Upraviť auto':'Nové auto',val:c||{},fields:[{k:'name',l:'Prezývka / názov',p:'napr. 330d Touring'},{k:'plate',l:'ŠPZ',p:'BA123XY',h:1},{k:'year',l:'Rok výroby',t:'num',h:1},{k:'make',l:'Značka',r:1,h:1,d:'BMW'},{k:'model',l:'Model / rad',h:1,p:'rad 3',list:SERIES},{k:'chassis',l:'Karoséria / kód',h:1,p:'G20, F31, E46…'},{k:'engine',l:'Motor',h:1,p:'B57, N47, S58…'},{k:'fuel',l:'Palivo',t:'select',o:FUELS,h:1},{k:'km',l:'Aktuálny stav km',t:'num',h:1},{k:'vin',l:'VIN'},{k:'notes',l:'Poznámky',t:'area',p:'olej 0W-30 LL-04, pneumatiky 225/45 R18 RFT…'},{k:'archived',l:'Auto je predané / archivované',t:'check'}],
+  onSave:o=>{const n={...(c||{id:nid(),created:today(),ord:S.cars.length?Math.max(...S.cars.map(x=>N(x.ord)))+1:0}),...o,plate:(o.plate||'').toUpperCase()};if(n.archived&&CFG.defCar===n.id){CFG.defCar='';saveCfg()}put('cars',n);car=n.id;if(!c)tab='prehlad';render()},
+  onDel:c&&(()=>{['logs','fuel','rems'].forEach(k=>of(k,c.id).forEach(x=>del(k,x.id)));del('cars',c.id);if(CFG.defCar===c.id){CFG.defCar='';saveCfg()}toast('Auto zmazané')})})}
 function logForm(l){const c=C();form({title:l?'Upraviť záznam':'Nová oprava / úprava',photos:1,val:l||{},fields:[
   {k:'title',l:'Čo sa robilo',r:1,p:'Výmena brzdových platničiek'},{k:'date',l:'Dátum',t:'date',r:1,h:1,d:today()},{k:'km',l:'Stav km',t:'num',h:1,d:curKm(c)||''},
-  {k:'cat',l:'Kategória',t:'select',o:CATS,h:1},{k:'shop',l:'Servis / kto robil',h:1,p:'BMW servis, nezávislý servis, sám'},
+  {k:'cat',l:'Kategória',t:'select',o:CFG.cats.length?CFG.cats:['Iné'],h:1},{k:'shop',l:'Servis / kto robil',h:1,p:'servis alebo sám',list:CFG.shops,chips:CFG.shops},
   {k:'parts',l:'Diely (€)',t:'num',h:1},{k:'labor',l:'Práca (€)',t:'num',h:1},
   {k:'partsList',l:'Použité diely a čísla',t:'area',p:'34 11 6 860 016 – platničky predné'},{k:'notes',l:'Poznámky',t:'area',p:'záruka 2 roky, na budúce skontrolovať kotúče'}],
   onSave:o=>{if(l){const keep=new Set((o.photos||[]).map(p=>p.id));dropPhotos((l.photos||[]).map(p=>p.id).filter(i=>!keep.has(i)))}put('logs',{...(l||{id:nid(),carId:car}),...o})},onDel:l&&(()=>del('logs',l.id))})}
@@ -348,17 +501,23 @@ function fuelForm(f){const c=C();form({title:f?'Upraviť tankovanie':'Tankovanie
   {k:'date',l:'Dátum',t:'date',r:1,h:1,d:today()},{k:'km',l:'Stav km',t:'num',r:1,nz:1,h:1,p:String(curKm(c)||'')},
   {k:'liters',l:'Litre',t:'num',r:1,nz:1,h:1},{k:'price',l:'Suma (€)',t:'num',h:1},{k:'station',l:'Čerpacia stanica',p:'Slovnaft, Shell…'},{k:'full',l:'Tankoval som do plna',t:'check'}],
   onSave:o=>put('fuel',{...(f||{id:nid(),carId:car}),...o}),onDel:f&&(()=>del('fuel',f.id))})}
-function remForm(r){form({title:r?'Upraviť pripomienku':'Nová pripomienka',val:r||{},fields:[
-  {k:'type',l:'Typ',t:'select',o:RTYPES,h:1},{k:'title',l:'Vlastný názov',h:1,p:'nepovinné'},
+function remForm(r){const km=curKm(C()),names=CFG.rtypes.map(t=>t.n).filter(Boolean);
+  form({title:r?'Upraviť pripomienku':'Nová pripomienka',val:r||{},fields:[
+  {k:'type',l:'Typ',t:'select',o:names.length?names:['Iné'],h:1},{k:'title',l:'Vlastný názov',h:1,p:'nepovinné'},
   {k:'dueDate',l:'Termín (dátum)',t:'date',h:1},{k:'dueKm',l:'alebo pri stave km',t:'num',h:1},
   {k:'everyM',l:'Opakovať každých … mesiacov',t:'num',h:1,p:'napr. 12'},{k:'everyKm',l:'alebo každých … km',t:'num',h:1,p:'napr. 15000'},
-  {t:'hint',k:'_',l:'Pri opakovanej pripomienke sa po označení „Hotovo“ automaticky nastaví ďalší termín.'},{k:'notes',l:'Poznámky',t:'area'}],
+  {t:'hint',k:'_',l:'Termín a opakovanie sa predvyplnia podľa typu (nastavíš v Nastaveniach). Po „Hotovo“ sa ďalší termín nastaví sám.'},{k:'notes',l:'Poznámky',t:'area'}],
+  onOpen:()=>{const ty=$('#f_type'),F=k=>$('#f_'+k);let auto=!r;
+    const fill=()=>{const t=CFG.rtypes.find(x=>x.n===ty.value)||{};const m=N(t.m),k=N(t.km);
+      F('everyM').value=m||'';F('everyKm').value=k||'';F('dueDate').value=m?addM(m):'';F('dueKm').value=k?km+k:''};
+    if(auto)fill();ty.addEventListener('change',()=>{if(auto||!F('dueDate').value&&!F('dueKm').value){auto=true;fill()}});
+    ['dueDate','dueKm','everyM','everyKm'].forEach(k=>F(k).addEventListener('input',()=>auto=false))},
   onSave:o=>{if(!o.dueDate&&!N(o.dueKm)){toast('Zadaj dátum alebo stav km');return false}put('rems',{...(r||{id:nid(),carId:car,done:false}),...o})},onDel:r&&(()=>del('rems',r.id))})}
 function showLog(l){
   openSheet(`<div class="sh"><h2>${esc(l.title)}</h2><button class="x" data-close aria-label="Zavrieť">×</button></div>
   <dl class="dt"><dt>Dátum</dt><dd>${fd(l.date)}</dd><dt>Kategória</dt><dd>${esc(l.cat)}</dd>${N(l.km)?`<dt>Stav km</dt><dd>${num(l.km)} km</dd>`:''}${l.shop?`<dt>Servis</dt><dd>${esc(l.shop)}</dd>`:''}
   <dt>Diely</dt><dd>${money(N(l.parts))}</dd><dt>Práca</dt><dd>${money(N(l.labor))}</dd><dt>Spolu</dt><dd><b>${money(cost(l))}</b></dd>
-  ${l.partsList?`<dt>Diely</dt><dd>${esc(l.partsList)}</dd>`:''}${l.notes?`<dt>Poznámky</dt><dd>${esc(l.notes)}</dd>`:''}</dl>
+  ${l.partsList?`<dt>Použité diely</dt><dd>${esc(l.partsList)}</dd>`:''}${l.notes?`<dt>Poznámky</dt><dd>${esc(l.notes)}</dd>`:''}</dl>
   ${(l.photos||[]).length?`<div class="thumbs">${l.photos.map((p,i)=>`<button class="t" data-lb="${esc(purl(p))}" aria-label="Zväčšiť fotku ${i+1}"><img src="${esc(purl(p))}" alt=""></button>`).join('')}</div>`:''}
   <div class="acts"><span class="sp"></span><button class="btn pri" data-edit="log" data-id="${esc(l.id)}">Upraviť</button></div>`);
 }
@@ -371,26 +530,30 @@ function showRem(r){
 }
 function doneRem(r){
   const km=curKm(C());
-  if(N(r.everyM)||N(r.everyKm)){const d=new Date();if(N(r.everyM))d.setMonth(d.getMonth()+N(r.everyM));
-    put('rems',{...r,last:today(),dueDate:N(r.everyM)?iso(d):r.dueDate,dueKm:N(r.everyKm)?km+N(r.everyKm):r.dueKm});toast('Hotovo – ďalší termín je nastavený')}
+  if(N(r.everyM)||N(r.everyKm)){put('rems',{...r,last:today(),dueDate:N(r.everyM)?addM(N(r.everyM)):r.dueDate,dueKm:N(r.everyKm)?km+N(r.everyKm):r.dueKm});toast('Hotovo – ďalší termín je nastavený')}
   else{put('rems',{...r,done:true,last:today()});toast('Označené ako vybavené')}
 }
 
 /* ---------- export / import ---------- */
 const csvc=v=>{v=String(v??'');return/[;"\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
 const dnum=n=>String(n===''||n==null?'':n).replace('.',',');
-const carName=id=>{const c=S.cars.find(x=>x.id===id);return c?(c.name||c.make+' '+c.model):''};
+const carName=id=>{const c=S.cars.find(x=>x.id===id);return c?cname(c):''};
+const slug=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toLowerCase()||'auto';
 async function out(name,data,type='text/csv'){
   const blob=new Blob([data],{type}),f=new File([blob],name,{type});
   if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return true}catch(e){if(e.name==='AbortError')return true;if(e.name==='NotAllowedError')return false}}
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},5000);return true;
 }
 const b64=b=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(r.error);r.readAsDataURL(b)});
-async function backup(){
+async function backup(cid){
   toast('Pripravujem zálohu…');
-  const logs=[];for(const l of S.logs){const ph=[];for(const p of l.photos||[]){let url=p.url||'';try{const b=idb&&await tx('photos','readonly',st=>st.get(p.id));if(b)url=await b64(b)}catch(e){}ph.push({id:p.id,url})}logs.push({...l,photos:ph})}
-  const name=`garaz-zaloha-${today()}.json`,data=JSON.stringify({app:'garaz',v:2,exported:today(),cars:S.cars,logs,fuel:S.fuel,rems:S.rems});
-  const done=()=>{try{localStorage.setItem('garaz-backup',today())}catch(e){}render()};
+  const pick=k=>cid?of(k,cid):S[k];
+  const logs=[];for(const l of pick('logs')){const ph=[];for(const p of l.photos||[]){let url=p.url||'';try{const b=idb&&await tx('photos','readonly',st=>st.get(p.id));if(b)url=await b64(b)}catch(e){}ph.push({id:p.id,url})}logs.push({...l,photos:ph})}
+  const c=cid&&S.cars.find(x=>x.id===cid),full=!cid||S.cars.length===1;
+  const name=cid?`crazyworks-${slug(cname(c))}-${today()}.json`:`crazyworks-zaloha-${today()}.json`;
+  const cfg={...CFG,pin:undefined};
+  const data=JSON.stringify({app:'garaz',v:3,exported:today(),scope:cid?'car':'all',cars:cid?[c]:S.cars,logs,fuel:pick('fuel'),rems:pick('rems'),...(cid?{}:{cfg})});
+  const done=()=>{if(full)try{localStorage.setItem('garaz-backup',today())}catch(e){}render()};
   if(await out(name,data,'application/json'))return done();
   openSheet(`<div class="sh"><h2>Záloha je pripravená</h2><button class="x" data-close aria-label="Zavrieť">×</button></div><p>Ťukni na tlačidlo a v ponuke zvoľ <b>Uložiť do Súborov</b> (iCloud Drive) alebo si ju pošli e-mailom.</p><div class="acts"><span class="sp"></span><button class="btn pri" id="bk2">Uložiť zálohu</button></div>`);
   $('#bk2').addEventListener('click',async()=>{if(await out(name,data,'application/json')){closeSheet();done()}});
@@ -406,18 +569,20 @@ async function importJson(file){
   try{const d=JSON.parse(await file.text());let n=0;
     for(const k of Object.keys(S)){if(!Array.isArray(d[k]))continue;for(const x of d[k]){if(!x||typeof x!=='object'||typeof x.id!=='string')continue;
       if(k==='logs'){const ph=[];for(const p of Array.isArray(x.photos)?x.photos:[]){if(p&&typeof p.url==='string'&&p.url.startsWith('data:image/')&&idb){try{const b=await (await fetch(p.url)).blob(),id=typeof p.id==='string'?p.id:nid();await tx('photos','readwrite',st=>st.put(b,id));PU[id]=URL.createObjectURL(b);ph.push({id})}catch(e){}}else if(p&&PU[p.id])ph.push({id:p.id})}x.photos=ph}
-      const i=S[k].findIndex(y=>y.id===x.id);if(i>=0)S[k][i]=x;else S[k].push(x);n++}await persist(k)}render();
-    toast(n?`Obnovených ${n} položiek`:'V súbore nie sú žiadne dáta')}catch(e){toast('Súbor sa nedá prečítať')}
+      const i=S[k].findIndex(y=>y.id===x.id);if(i>=0)S[k][i]=x;else S[k].push(x);n++}await persist(k)}
+    if(d.cfg&&typeof d.cfg==='object'){const pin=CFG.pin;for(const k of Object.keys(DEFCFG))if(k!=='pin'&&d.cfg[k]!==undefined&&typeof d.cfg[k]===typeof DEFCFG[k])CFG[k]=d.cfg[k];CFG.pin=pin;saveCfg();applySkin()}
+    render();toast(n?`Obnovených ${n} položiek`:'V súbore nie sú žiadne dáta')}catch(e){toast('Súbor sa nedá prečítať')}
 }
 
 /* ---------- events ---------- */
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
 const find=(k,id)=>S[k].find(x=>x.id===id);
+async function moveCar(id,dir){const a=cars(),i=a.findIndex(c=>c.id===id),j=i+dir;if(j<0||j>=a.length)return;a.forEach((c,k)=>c.ord=k);[a[i].ord,a[j].ord]=[a[j].ord,a[i].ord];for(const c of a)await put('cars',c,true);render()}
 document.addEventListener('click',e=>{
-  const t=e.target.closest('button,[data-lb],[data-close]');if(!t)return;const d=t.dataset;
+  const t=e.target.closest('button,[data-lb],[data-close]');if(!t||t.closest('#lock'))return;const d=t.dataset;
   if(d.lb){const lb=$('#lb');lb.querySelector('img').src=d.lb;lb.hidden=false;return}
   if('close' in d){closeSheet();return}
-  if(d.tab){tab=d.tab;render();scrollTo({top:$('#tabs').offsetTop,behavior:'smooth'});return}
+  if(d.tab){tab=d.tab;render();scrollTo({top:tab==='nastavenia'?0:$('#tabs').offsetTop,behavior:'smooth'});return}
   if('cat' in d){fcat=d.cat;renderView();return}
   if(d.open==='log')return showLog(find('logs',d.id));
   if(d.open==='fuel')return fuelForm(find('fuel',d.id));
@@ -426,26 +591,56 @@ document.addEventListener('click',e=>{
   if(d.edit==='rem')return remForm(find('rems',d.id));
   if(d.done){doneRem(find('rems',d.done));closeSheet();return}
   if(d.reopen){put('rems',{...find('rems',d.reopen),done:false});closeSheet();return}
+  /* settings */
+  if(d.skin&&t.classList.contains('skin')){setCfg(c=>c.skin=d.skin);applySkin();return}
+  if(d.dmode)return setCfg(c=>c.dial=d.dmode);
+  if(d.dmax)return setCfg(c=>c.dialMax=+d.dmax);
+  if(d.cup)return moveCar(d.cup,-1);
+  if(d.cdown)return moveCar(d.cdown,1);
+  if(d.cdef){setCfg(c=>c.defCar=c.defCar===d.cdef?'':d.cdef);return}
+  if(d.carch){const c=find('cars',d.carch);put('cars',{...c,archived:!c.archived});if(!c.archived&&CFG.defCar===c.id)setCfg(x=>x.defCar='');toast(c.archived?'Auto je späť medzi aktívnymi':'Auto presunuté do archívu');return}
+  if(d.catDel!==undefined){if(CFG.cats.length<2)return toast('Aspoň jedna kategória musí zostať');return setCfg(c=>c.cats.splice(+d.catDel,1))}
+  if(d.shopDel!==undefined)return setCfg(c=>c.shops.splice(+d.shopDel,1));
+  if(d.rtdel!==undefined)return setCfg(c=>c.rtypes.splice(+d.rtdel,1));
+  if(d.cexp)return backup(d.cexp);
   const a=d.act;
   if(a==='newCar')carForm();else if(a==='editCar')carForm(C());else if(a==='newLog')logForm();else if(a==='newRem')remForm();
   else if(a==='csvLogs')exportCsv('logs');else if(a==='csvFuel')exportCsv('fuel');
   else if(a==='json')backup();
+  else if(a==='cat-add'||a==='shop-add'){const k=a==='cat-add'?'cats':'shops',el=$(a==='cat-add'?'#cat-new':'#shop-new'),v=el.value.trim();if(!v)return el.focus();if(CFG[k].includes(v))return toast('Už v zozname je');setCfg(c=>c[k].push(v))}
+  else if(a==='rt-add'){const v=$('#rt-new').value.trim();if(!v)return $('#rt-new').focus();setCfg(c=>c.rtypes.push({n:v,m:'',km:''}))}
+  else if(a==='pin-change')checkPin('Zmena PIN',()=>newPin(()=>toast('PIN zmenený'),()=>{}),()=>{});
 });
+document.addEventListener('change',e=>{
+  const t=e.target,d=t.dataset;
+  if(t.id==='imp'&&t.files[0]){importJson(t.files[0]);t.value='';return}
+  if(d.catEdit!==undefined){const i=+d.catEdit,old=CFG.cats[i],v=t.value.trim();if(!v||v===old){t.value=old;return}if(CFG.cats.includes(v)){t.value=old;return toast('Taká kategória už existuje')}
+    S.logs.forEach(l=>{if(l.cat===old)l.cat=v});persist('logs');if(fcat===old)fcat=v;return setCfg(c=>c.cats[i]=v)}
+  if(d.shopEdit!==undefined){const v=t.value.trim();if(!v){t.value=CFG.shops[+d.shopEdit];return}return setCfg(c=>c.shops[+d.shopEdit]=v)}
+  if(d.rt!==undefined){const r=CFG.rtypes[+d.rt];if(!r)return;if(d.f==='n'){const v=t.value.trim();if(!v){t.value=r.n;return}r.n=v}else r[d.f]=t.value.trim()===''?'':N(t.value);saveCfg();return}
+  if(d.cfg){CFG[d.cfg]=Math.max(0,N(t.value));t.value=CFG[d.cfg];saveCfg();renderHero();spin();return}
+  if(t.id==='pinOn'){if(t.checked){t.checked=false;newPin(()=>{toast('Zámok zapnutý');render()},()=>{})}else{t.checked=true;checkPin('Vypnúť zámok',()=>{CFG.pin={on:false,h:''};saveCfg();toast('Zámok vypnutý');render()},()=>{})}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&['cat-new','shop-new','rt-new'].includes(e.target.id)){e.preventDefault();$(`[data-act="${e.target.id.replace('-new','-add')}"]`).click()}});
 $('#addCar').addEventListener('click',()=>carForm());
+$('#gear').addEventListener('click',()=>{tab='nastavenia';render();scrollTo({top:0})});
 $('#fab').addEventListener('click',()=>tab==='tankovanie'?fuelForm():tab==='pripomienky'?remForm():logForm());
 $('#carSel').addEventListener('change',e=>{car=e.target.value;render()});
 $('#lb').addEventListener('click',()=>$('#lb').hidden=true);
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#lb').hidden)$('#lb').hidden=true;else closeSheet()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#lock').hidden){if(!$('#lb').hidden)$('#lb').hidden=true;else closeSheet()}});
 document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;const p=e.target.selectionStart;renderView();const n=$('#q');n.focus();n.setSelectionRange(p,p)}});
-document.addEventListener('change',e=>{if(e.target.id==='imp'&&e.target.files[0]){importJson(e.target.files[0]);e.target.value=''}});
+let hidAt=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hidAt=Date.now();else if(hidAt&&Date.now()-hidAt>60000)lockApp()});
 
 /* ---------- start ---------- */
 (async()=>{
   try{idb=await idbOpen();const got={};for(const k of Object.keys(S))got[k]=await tx('kv','readonly',st=>st.get(k));
     if(Object.values(got).every(v=>!v)){loadLocal();for(const k in S)if(S[k].length)await persist(k)}else for(const k in S)S[k]=Array.isArray(got[k])?got[k]:[];
-  }catch(e){backend='local';loadLocal();toast('Úložisko nie je dostupné – nepoužívaj súkromné prehliadanie')}
-  render();await loadPhotos();render();
+    const cf=await tx('kv','readonly',st=>st.get('cfg'));if(cf&&typeof cf==='object')CFG={...CFG,...cf};
+  }catch(e){backend='local';loadLocal();try{const cf=JSON.parse(localStorage.getItem('cw-cfg')||'null');if(cf)CFG={...CFG,...cf}}catch(x){}toast('Úložisko nie je dostupné – nepoužívaj súkromné prehliadanie')}
+  applySkin();try{localStorage.setItem('cw-skin',CFG.skin)}catch(e){}
+  const dc=S.cars.find(c=>c.id===CFG.defCar&&!c.archived);if(dc)car=dc.id;
+  lockApp();render();await loadPhotos();render();
   try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
   if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
