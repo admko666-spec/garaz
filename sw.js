@@ -1,5 +1,5 @@
 // Garáž – offline cache. Raise V when you change index.html so phones pick up the new version.
-const V='garaz-v3';
+const V='garaz-v4';
 const CORE=['./','./index.html'];
 const EXTRA=['./manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE).then(()=>Promise.all(EXTRA.map(u=>c.add(u).catch(()=>{})))) ).then(()=>self.skipWaiting()))});
