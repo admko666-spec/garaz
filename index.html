@@ -37,7 +37,7 @@ body.lock{overflow:hidden}
 h1,h2,h3{font-family:"Titillium Web",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
 button,input,select,textarea{font:inherit;color:inherit}
 .wrap{max-width:820px;margin:0 auto}
-.hero{color:#f2f4f6;background:var(--hero);padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 26px max(16px,env(safe-area-inset-left))}
+.hero{color:#f2f4f6;background:var(--hero);padding:calc(env(safe-area-inset-top) + 14px) max(16px,env(safe-area-inset-right)) 26px max(16px,env(safe-area-inset-left))}
 .stripe{height:7px;background:linear-gradient(90deg,#4fb4e6 0 33.4%,#24408f 0 66.7%,#e2231a 0)}
 :root:not([data-skin=bmw]) .stripe{display:none}
 .bar{display:flex;gap:8px;align-items:center}
@@ -73,7 +73,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .alert{display:flex;gap:10px;align-items:center;margin-top:14px;padding:10px 14px;border-radius:8px;background:#3a1210;color:#ffd9d5;font-size:15px;border:1px solid #7a231c;cursor:pointer;width:100%;text-align:left}
 .alert.soon{background:#33260c;color:#ffe6bd;border-color:#6a4b12}
 .welcome{padding:30px 0 10px}.welcome h1{font-size:clamp(36px,8vw,54px);font-style:italic}.welcome p{color:#b9c0c7;max-width:34em}
-.tabs{position:sticky;top:0;z-index:5;background:var(--tabs);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(8px,env(safe-area-inset-left))}
+body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top);background:var(--bg);z-index:9}
+.tabs{position:sticky;top:env(safe-area-inset-top);z-index:5;background:var(--tabs);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(8px,env(safe-area-inset-left))}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;border:0;background:none;padding:0 14px;height:52px;font:600 16px "Titillium Web",Inter,sans-serif;color:var(--mut);position:relative;cursor:pointer}
 .tabs button[aria-selected=true]{color:var(--ink)}
@@ -266,11 +267,10 @@ function remState(r,km){
   return{s,t:p.join(' · ')||'bez termínu'};
 }
 function fuelStats(cid){
-  const f=of('fuel',cid).sort((a,b)=>N(a.km)-N(b.km));const per={};let last=null,acc=0,L=0,K=0;
-  for(const x of f){if(last){acc+=N(x.liters);if(x.full){const d=N(x.km)-N(last.km);if(d>0){per[x.id]=acc/d*100;L+=acc;K+=d}last=x;acc=0}}else if(x.full){last=x;acc=0}}
-  const liters=f.reduce((s,x)=>s+N(x.liters),0),spent=f.reduce((s,x)=>s+N(x.price),0);
-  return{per,avg:K?L/K*100:0,liters,spent,ppl:liters?spent/liters:0};
+  const f=of('fuel',cid),y=String(new Date().getFullYear()),m=today().slice(0,7),sum=a=>a.reduce((t,x)=>t+N(x.price),0);
+  const spent=sum(f);return{n:f.length,spent,year:sum(f.filter(x=>(x.date||'').startsWith(y))),month:sum(f.filter(x=>(x.date||'').startsWith(m))),avg:f.length?spent/f.length:0};
 }
+const stations=()=>{const c={};S.fuel.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).forEach((f,i)=>{const k=(f.station||'').trim();if(k)c[k]=(c[k]||0)+1+(i<5?3:0)});return Object.keys(c).sort((a,b)=>c[b]-c[a])};
 
 /* ---------- render ---------- */
 function render(){
@@ -319,7 +319,7 @@ function renderHero(){
     <h1>${esc(cname(c))}${c.archived?'<span class="arch">Archív</span>':''}</h1>
     <p class="sub">${esc([c.name?[c.make,c.model].filter(Boolean).join(' '):'',c.chassis,c.engine,c.year,c.fuel,c.vin&&'VIN '+c.vin].filter(Boolean).join(' · '))} <button class="btn sm" data-act="editCar" style="margin-left:6px">Upraviť</button></p></div>
     ${CFG.dial==='digital'?odo(km):dial(km)}</div>
-    <div class="kpis"><div><b>${money(yr)}</b><span>Výdavky ${y} vrátane paliva</span></div><div><b>${money(tot)}</b><span>Opravy a úpravy spolu</span></div><div><b>${fs.avg?num(fs.avg,1)+' l':'–'}</b><span>Ø spotreba / 100 km</span></div><div><b>${L.length}</b><span>${L.length===1?'záznam':L.length>1&&L.length<5?'záznamy':'záznamov'} v knižke</span></div></div>
+    <div class="kpis"><div><b>${money(yr)}</b><span>Výdavky ${y} vrátane paliva</span></div><div><b>${money(tot)}</b><span>Opravy a úpravy spolu</span></div><div><b>${money(fs.year)}</b><span>Palivo ${y}</span></div><div><b>${L.length}</b><span>${L.length===1?'záznam':L.length>1&&L.length<5?'záznamy':'záznamov'} v knižke</span></div></div>
     ${rs.length?`<button class="alert ${late?'':'soon'}" data-tab="pripomienky">${late?`${late} ${late===1?'termín je':'termíny sú'} po splatnosti`:`${rs.length} ${rs.length===1?'termín sa blíži':'termíny sa blížia'}`} – zobraziť pripomienky</button>`:''}`;
 }
 function logItem(l){
@@ -365,10 +365,11 @@ function renderView(){
     <div class="chips">${['',...used].map(k=>`<button data-cat="${esc(k)}" aria-pressed="${fcat===k}">${esc(k||'Všetko')}</button>`).join('')}</div>
     ${F.length?Object.keys(groups).sort().reverse().map(y=>`<div class="yr"><span>${esc(y)}</span><span>${money(groups[y].reduce((s,l)=>s+cost(l),0))}</span></div><div class="list">${groups[y].map(logItem).join('')}</div>`).join(''):`<div class="empty">${L.length?'Nič nezodpovedá hľadaniu.':'Zatiaľ žiadne záznamy. Pridaj prvú opravu tlačidlom vpravo dole.'}</div>`}`;
   }else if(tab==='tankovanie'){
-    const fs=fuelStats(c.id),F=of('fuel',c.id).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||N(b.km)-N(a.km));
-    v.innerHTML=`<div class="grid2"><div class="card mini"><b>${fs.avg?num(fs.avg,1)+' l':'–'}</b><span>Ø spotreba na 100 km</span></div><div class="card mini"><b>${fs.ppl?money(fs.ppl):'–'}</b><span>Ø cena za liter</span></div><div class="card mini"><b>${money(fs.spent)}</b><span>Palivo spolu</span></div><div class="card mini"><b>${num(fs.liters)} l</b><span>Natankované spolu</span></div></div>
-    <p class="foot" style="margin-top:12px">Spotreba sa počíta medzi dvoma tankovaniami „do plna“.</p>
-    <h2>História</h2>${F.length?`<div class="list">${F.map(f=>{const d=f.date?pd(f.date):null;return`<button class="item" data-open="fuel" data-id="${esc(f.id)}"><div class="date"><b>${d?d.getDate():'–'}</b><span>${d?MON[d.getMonth()]+' '+d.getFullYear():''}</span></div><h3>${num(N(f.liters),2)} l${f.full?' · do plna':''}</h3><div class="amt">${money(N(f.price))}<small>${fs.per[f.id]?num(fs.per[f.id],1)+' l/100':''}</small></div><div class="meta">${num(f.km)} km${N(f.liters)?' · '+money(N(f.price)/N(f.liters))+'/l':''}${f.station?' · '+esc(f.station):''}</div></button>`}).join('')}</div>`:`<div class="empty">Zatiaľ žiadne tankovanie.</div>`}`;
+    const fs=fuelStats(c.id),F=of('fuel',c.id).sort((a,b)=>(b.date||'').localeCompare(a.date||'')),groups={};
+    F.forEach(f=>{const k=(f.date||'????-??').slice(0,7);(groups[k]=groups[k]||[]).push(f)});
+    const ml=k=>{const[y,m]=k.split('-');return m&&m!=='??'?MON[+m-1]+' '+y:'bez dátumu'};
+    v.innerHTML=`<div class="grid2"><div class="card mini"><b>${money(fs.month)}</b><span>Tento mesiac</span></div><div class="card mini"><b>${money(fs.year)}</b><span>Tento rok</span></div><div class="card mini"><b>${money(fs.spent)}</b><span>Palivo spolu</span></div><div class="card mini"><b>${fs.n?money(fs.avg):'–'}</b><span>Ø za tankovanie (${fs.n}×)</span></div></div>
+    <h2>História</h2>${F.length?Object.keys(groups).sort().reverse().map(k=>`<div class="yr"><span>${esc(ml(k))}</span><span>${money(groups[k].reduce((t,f)=>t+N(f.price),0))}</span></div><div class="list">${groups[k].map(f=>{const d=f.date?pd(f.date):null;return`<button class="item" data-open="fuel" data-id="${esc(f.id)}"><div class="date"><b>${d?d.getDate():'–'}</b><span>${d?MON[d.getMonth()]+' '+d.getFullYear():''}</span></div><h3>${esc(f.station||'Tankovanie')}</h3><div class="amt">${money(N(f.price))}</div><div class="meta">${N(f.liters)?num(N(f.liters),2)+' l':''}${N(f.liters)&&N(f.km)?' · ':''}${N(f.km)?num(f.km)+' km':''}</div></button>`}).join('')}</div>`).join(''):`<div class="empty">Zatiaľ žiadne tankovanie. Pridaj ho tlačidlom vpravo dole.</div>`}`;
   }else if(tab==='pripomienky'){
     const R=of('rems',c.id),open=R.filter(r=>!r.done).sort((a,b)=>(a.dueDate||'9').localeCompare(b.dueDate||'9')),done=R.filter(r=>r.done);
     v.innerHTML=`<p class="foot" style="margin-top:0">Termíny sa porovnávajú s dnešným dátumom a s najvyšším zapísaným stavom km (${num(km)} km). „Čoskoro“ znamená do ${num(CFG.soonDays)} dní alebo ${num(CFG.soonKm)} km – zmeníš v nastaveniach.</p>
@@ -497,10 +498,10 @@ function logForm(l){const c=C();form({title:l?'Upraviť záznam':'Nová oprava /
   {k:'parts',l:'Diely (€)',t:'num',h:1},{k:'labor',l:'Práca (€)',t:'num',h:1},
   {k:'partsList',l:'Použité diely a čísla',t:'area',p:'34 11 6 860 016 – platničky predné'},{k:'notes',l:'Poznámky',t:'area',p:'záruka 2 roky, na budúce skontrolovať kotúče'}],
   onSave:o=>{if(l){const keep=new Set((o.photos||[]).map(p=>p.id));dropPhotos((l.photos||[]).map(p=>p.id).filter(i=>!keep.has(i)))}put('logs',{...(l||{id:nid(),carId:car}),...o})},onDel:l&&(()=>del('logs',l.id))})}
-function fuelForm(f){const c=C();form({title:f?'Upraviť tankovanie':'Tankovanie',val:f||{full:true},fields:[
-  {k:'date',l:'Dátum',t:'date',r:1,h:1,d:today()},{k:'km',l:'Stav km',t:'num',r:1,nz:1,h:1,p:String(curKm(c)||'')},
-  {k:'liters',l:'Litre',t:'num',r:1,nz:1,h:1},{k:'price',l:'Suma (€)',t:'num',h:1},{k:'station',l:'Čerpacia stanica',p:'Slovnaft, Shell…'},{k:'full',l:'Tankoval som do plna',t:'check'}],
-  onSave:o=>put('fuel',{...(f||{id:nid(),carId:car}),...o}),onDel:f&&(()=>del('fuel',f.id))})}
+function fuelForm(f){const st=stations();form({title:f?'Upraviť tankovanie':'Tankovanie',val:f||{},fields:[
+  {k:'price',l:'Za koľko (€)',t:'num',r:1,nz:1,h:1,p:'napr. 75,50'},{k:'date',l:'Dátum',t:'date',r:1,h:1,d:today()},
+  {k:'station',l:'Kde',p:'Slovnaft, Shell, OMV…',list:st,chips:st.slice(0,4)}],
+  onSave:o=>put('fuel',{...(f||{id:nid(),carId:car}),...o}),onDel:f&&(()=>del('fuel',f.id)),onOpen:()=>{if(!f)setTimeout(()=>$('#f_price').focus(),250)}})}
 function remForm(r){const km=curKm(C()),names=CFG.rtypes.map(t=>t.n).filter(Boolean);
   form({title:r?'Upraviť pripomienku':'Nová pripomienka',val:r||{},fields:[
   {k:'type',l:'Typ',t:'select',o:names.length?names:['Iné'],h:1},{k:'title',l:'Vlastný názov',h:1,p:'nepovinné'},
@@ -562,8 +563,8 @@ function exportCsv(kind){
   const st=today();
   if(kind==='logs')out(`opravy-${st}.csv`,'﻿'+[['Auto','Dátum','Kategória','Popis','Km','Diely €','Práca €','Spolu €','Servis','Použité diely','Poznámky'].join(';'),
     ...S.logs.slice().sort((a,b)=>(a.date||'').localeCompare(b.date||'')).map(l=>[carName(l.carId),l.date,l.cat,l.title,l.km,dnum(l.parts),dnum(l.labor),dnum(cost(l)),l.shop,l.partsList,l.notes].map(csvc).join(';'))].join('\n'));
-  else out(`tankovanie-${st}.csv`,'﻿'+[['Auto','Dátum','Km','Litre','Suma €','Do plna','Stanica'].join(';'),
-    ...S.fuel.slice().sort((a,b)=>(a.date||'').localeCompare(b.date||'')).map(f=>[carName(f.carId),f.date,f.km,dnum(f.liters),dnum(f.price),f.full?'áno':'nie',f.station].map(csvc).join(';'))].join('\n'));
+  else out(`tankovanie-${st}.csv`,'﻿'+[['Auto','Dátum','Suma €','Stanica'].join(';'),
+    ...S.fuel.slice().sort((a,b)=>(a.date||'').localeCompare(b.date||'')).map(f=>[carName(f.carId),f.date,dnum(f.price),f.station].map(csvc).join(';'))].join('\n'));
 }
 async function importJson(file){
   try{const d=JSON.parse(await file.text());let n=0;
